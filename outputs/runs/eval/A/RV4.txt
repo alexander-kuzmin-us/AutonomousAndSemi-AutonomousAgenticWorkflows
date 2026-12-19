@@ -1,0 +1,29 @@
+=== RV4 (restricted_visibility) restricted visibility but in sight -> Section II applies
+OOW > Visibility restricted by rain showers, about 2 miles. Own heading 000 T, 12 knots. Target bearing 045 T, 3.0 nm by ARPA, course 262 speed 12, tracked 5 min. She is in sight: I can see her red sidelight.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 45.0, "bearing_reference": "true", "target_range_nm": 3.0, "target_course": 262.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "target_type": "unknown", "lights_seen": "red sidelight", "visibility": "restricted", "in_sight": true, "observation_time_min": 0.0, "waters": "unknown", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":12,"target_bearing":45,"target_course":262,"target_range_nm":3,"target_speed":12}) -> {"target_bearing_true": 45.0, "target_relative_bearing": 45.0, "target_side": "starboard", "range_nm": 3.0, "own_relative_bearing_from_target": 323.0, "aspect": "red 37", "course_difference": 98.0, "cpa_nm": 0.21, "tc...
+  [step 2] bearing_trend({}) -> {"observations": 1, "trend": "only one observation so far; take another bearing in a few minutes"}
+  [step 3] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "give_way", "governing_rules": ["15", "16", "8"], "allowed_actions": ["starboard", "reduce_speed", "stop"], "stand_on_stage": null, "doubt": false,...
+  [step 4] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 5] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 6] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 7] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 50.0, "new_speed": 12.0, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 1.08, "tcpa_min": 7.28, "passes_ahead_of_target": false, "target_passes_on": "port", ...
+  [verifier] PASS
+  [step 8] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"crossing","explanation":"The geometry indicates a high risk of collision, wi...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 045.0 T (45 rel, starboard), 3.0 nm, aspect red 37; CPA 0.21 nm in 9.9 min
+  Situation: crossing; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 50 deg
+  Verified by simulation: new CPA 1.08 nm, target passes on own port side, readily apparent: True
+  Why: The geometry indicates a high risk of collision, with a CPA of 0.21 nm. As the give-way vessel in a crossing situation, action is required to avoid crossing ahead of the other vessel. Altering course 50 degrees to starboard will increase the CPA to 1.08 nm, which is safe.
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Assumptions: Target type not reported: treated as a power-driven vessel.
+  Confidence: medium (capped: assumptions or conflicts present)
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 9 LLM calls, 8 tool calls (0 rejected), 29051 tokens, 52.4 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

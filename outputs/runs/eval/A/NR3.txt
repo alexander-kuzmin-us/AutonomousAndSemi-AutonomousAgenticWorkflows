@@ -1,0 +1,26 @@
+=== NR3 (no_risk) bearing drawing right, passes 2.6 nm clear
+OOW > OWN SHIP   heading 180 T, speed 14.0 kn
+TARGET     bearing 220 T, range 7.0 nm [ARPA]
+           course 040 T, speed 12.0 kn, tracked 5 min [ARPA]
+           AIS: power-driven, under way using engine
+OBSERVED   in sight, clear weather
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 180.0, "own_speed": 14.0, "target_bearing": 220.0, "bearing_reference": "true", "target_range_nm": 7.0, "target_course": 40.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":180,"own_speed":14,"target_bearing":220,"target_course":40,"target_range_nm":7,"target_speed":12}) -> {"target_bearing_true": 220.0, "target_relative_bearing": 40.0, "target_side": "starboard", "range_nm": 7.0, "own_relative_bearing_from_target": 0.0, "aspect": "green 0", "course_difference": 140.0, "cpa_nm": 2.58, "t...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": false, "encounter_type": "no_risk", "own_role": "none", "governing_rules": ["7"], "allowed_actions": ["maintain"], "stand_on_stage": null, "doubt": false, "urgent": false, "notes": ["CPA 2.58 nm ...
+  [step 3] lookup_rule({"rule":"7"}) -> {"rule": "Rule 7", "title": "Risk of Collision", "text": "(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is...
+  [step 4] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [verifier] PASS
+  [step 5] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"no_risk","explanation":"The computed encounter geometry shows a CPA of 2.5...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 220.0 T (40 rel, starboard), 7.0 nm, aspect green 0; CPA 2.58 nm in 16.0 min
+  Situation: no_risk; own ship: none; risk of collision: no
+  Recommended: maintain
+  Why: The computed encounter geometry shows a CPA of 2.58 nm, which is above the 1.0 nm threshold. The encounter is classified as no risk, and the own role is none. Maintain current course and speed.
+  Rule 7 (Risk of Collision, p. 14): "(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is ..."
+  Confidence: high
+  Proposed action, for the OOW to accept or reject.
+  [stats] 6 LLM calls, 5 tool calls (0 rejected), 18161 tokens, 47.6 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

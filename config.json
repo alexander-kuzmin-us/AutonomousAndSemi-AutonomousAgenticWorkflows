@@ -1,0 +1,45 @@
+{
+  "backend": "ollama",
+  "backends": {
+    "ollama": {
+      "base_url": "http://localhost:11434/v1",
+      "model": "bridgewatch-gemma4:latest",
+      "model_digest_prefix": "756a5dde09f8",
+      "api_key_env": null,
+      "base_model": "gemma4:latest",
+      "base_digest_prefix": "c6eb396dbd59",
+      "num_ctx": 16384
+    },
+    "openai": {
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "model_digest_prefix": null,
+      "api_key_env": "OPENAI_API_KEY"
+    }
+  },
+  "temperature": 0,
+  "seed": 7,
+  "request_timeout_s": 180,
+  "max_steps": 14,
+  "thresholds": {
+    "safe_cpa_nm": 1.0,
+    "risk_cpa_nm": 1.0,
+    "risk_tcpa_max_min": 30,
+    "urgent_tcpa_min": 6,
+    "urgent_range_nm": 2.0,
+    "head_on_band_deg": 6,
+    "head_on_doubt_band_deg": 10,
+    "overtaking_sector_deg": 112.5,
+    "conflict_course_deg": 20,
+    "min_course_change_deg": 30,
+    "overtaking_doubt_band_deg": 5,
+    "steady_bearing_deg": 2.0,
+    "give_way_no_action_course_deg": 5
+  },
+  "reasoning_effort": {
+    "extract": "none",
+    "agent": "low",
+    "baseline": "low"
+  },
+  "max_questions": 3
+}

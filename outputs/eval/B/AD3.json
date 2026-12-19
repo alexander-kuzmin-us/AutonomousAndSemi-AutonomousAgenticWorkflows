@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The other vessel is approaching from your port side (left side), meaning you have her on your starboard beam. Under Rule 15, you are the stand-on vessel and must maintain your course and speed. The other vessel must keep clear of you. Continue monitoring her course and speed.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The other vessel is approaching from your port side (left side), meaning you have her on your starboard beam. Under Rule 15, you are the stand-on vessel and must maintain your course and speed. The other vessel must keep clear of you. Continue monitoring her course and speed.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1660,
+ "seconds": 39.7
+}

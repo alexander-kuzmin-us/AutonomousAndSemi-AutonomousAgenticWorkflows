@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The own ship and the target are maintaining nearly identical courses (000 T). They are running parallel to each other, with the target slightly to the starboard. As long as both vessels maintain their current courses and speeds, the risk of collision is low. Continue to monitor the target's movement and maintain a proper lookout.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The own ship and the target are maintaining nearly identical courses (000 T). They are running parallel to each other, with the target slightly to the starboard. As long as both vessels maintain their current courses and speeds, the risk of collision is low. Continue to monitor the target's movement and maintain a proper lookout.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1728,
+ "seconds": 41.8
+}

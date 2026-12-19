@@ -1,0 +1,28 @@
+=== OT2 (overtaking) 
+OOW > We're steering 090 at 18 knots. Radar has a vessel bearing 105 true, 2.8 miles, ARPA gives her course 080 at 10 knots. AIS: power-driven, under way using engine. In sight, only her sternlight visible. Open sea, no other traffic.
+  [input] validated report: {"own_heading": 90.0, "own_speed": 18.0, "target_bearing": 105.0, "bearing_reference": "true", "target_range_nm": 2.8, "target_course": 80.0, "target_speed": 10.0, "course_speed_source": "arpa", "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "sternlight", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":90,"own_speed":18,"target_bearing":105,"target_course":80,"target_range_nm":2.8,"target_speed":10}) -> {"target_bearing_true": 105.0, "target_relative_bearing": 15.0, "target_side": "starboard", "range_nm": 2.8, "own_relative_bearing_from_target": 205.0, "aspect": "red 155", "course_difference": 10.0, "cpa_nm": 0.15, "...
+  [step 2] bearing_trend({}) -> {"observations": 1, "trend": "only one observation so far; take another bearing in a few minutes"}
+  [step 3] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "overtaking", "own_role": "give_way", "governing_rules": ["13", "16", "8"], "allowed_actions": ["starboard", "port", "reduce_speed"], "stand_on_stage": null, "doubt": fals...
+  [step 4] lookup_rule({"rule":"13"}) -> {"rule": "Rule 13", "title": "Overtaking", "text": "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overt...
+  [step 5] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 6] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 7] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 140.0, "new_speed": 18.0, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.61, "tcpa_min": 3.91, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [verifier] PASS
+  [step 8] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"overtaking","explanation":"The vessel is in the give-way role, and the compu...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 105.0 T (15 rel, starboard), 2.8 nm, aspect red 155; CPA 0.15 nm in 20.1 min
+  Situation: overtaking; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 50 deg
+  Verified by simulation: new CPA 2.61 nm, target passes on own port side, readily apparent: True
+  Why: The vessel is in the give-way role, and the computed CPA of 0.15 nm indicates an immediate risk of collision. Per Rule 16, substantial action is required to keep clear. Altering course 50 degrees to starboard will increase the CPA to 2.61 nm, which is safe and readily apparent.
+  Rule 13 (Overtaking, p. 24): "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 9 LLM calls, 8 tool calls (0 rejected), 29748 tokens, 56.9 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

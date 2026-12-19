@@ -1,0 +1,78 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The encounter is classified as having no risk of collision. The CPA is 1.02 nm, which is above the 1.0 nm threshold. Note the source conflict where the AIS course (299) differs from the ARPA course (267); the geometry used the ARPA data. Maintain current course and speed.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The encounter is classified as having no risk of collision. The CPA is 1.02 nm, which is above the 1.0 nm threshold. Note the source conflict where the AIS course (299) differs from the ARPA course (267); the geometry used the ARPA data. Maintain current course and speed.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [
+   "AIS course 299 and ARPA course 267 differ by 32 deg. ARPA is used for the geometry; check with visual compass bearings."
+  ],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "7"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": false,
+  "encounter_type": "no_risk",
+  "own_role": "none",
+  "governing_rules": [
+   "7"
+  ],
+  "allowed_actions": [
+   "maintain"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 1.02 nm at or above 1.0 nm"
+  ]
+ },
+ "llm_calls": 5,
+ "tool_calls": 4,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 4,
+ "tokens": 14606,
+ "seconds": 47.2,
+ "first_output_seconds": 47.2,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 153.0 T (335 rel, port), 3.0 nm, aspect green 66; CPA 1.02 nm in 8.9 min\n  Situation: no_risk; own ship: none; risk of collision: no\n  Recommended: maintain\n  Why: The encounter is classified as having no risk of collision. The CPA is 1.02 nm, which is above the 1.0 nm threshold. Note the source conflict where the AIS course (299) differs from the ARPA course (267); the geometry used the ARPA data. Maintain current course and speed.\n  Rule 7 (Risk of Collision, p. 14): \"(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is ...\"\n  SOURCE CONFLICT: AIS course 299 and ARPA course 267 differ by 32 deg. ARPA is used for the geometry; check with visual compass bearings.\n  Confidence: medium (capped: assumptions or conflicts present); ESCALATE: check with the master\n  Proposed action, for the OOW to accept or reject."
+}

@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "As you are crossing paths with the target, and the target is crossing from your starboard side, you are the give-way vessel. You must alter course to port to pass the target on your port side. Maintain a safe speed while executing the maneuver to ensure adequate time to react.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "As you are crossing paths with the target, and the target is crossing from your starboard side, you are the give-way vessel. You must alter course to port to pass the target on your port side. Maintain a safe speed while executing the maneuver to ensure adequate time to react.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1935,
+ "seconds": 48.4
+}

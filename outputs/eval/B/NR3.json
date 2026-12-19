@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 20,
+  "new_speed_kn": 10,
+  "cpa_nm": 0.0,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "The relative bearing (220 T) matches the relative course (220 T), indicating a direct head-on collision path. Under Rule 14, both vessels must take action to avoid collision. Altering course to port and reducing speed will increase separation and reduce the risk of impact. Maintain a high level of vigilance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 20,
+  "new_speed_kn": 10,
+  "cpa_nm": 0.0,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "The relative bearing (220 T) matches the relative course (220 T), indicating a direct head-on collision path. Under Rule 14, both vessels must take action to avoid collision. Altering course to port and reducing speed will increase separation and reduce the risk of impact. Maintain a high level of vigilance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2637,
+ "seconds": 72.4
+}

@@ -1,0 +1,153 @@
+[A] 1/60 CG1: advisory in 55s
+[A] 2/60 CG2: advisory in 54s
+[A] 3/60 CG3: advisory in 57s
+[A] 4/60 CG4: advisory in 58s
+[A] 5/60 CG5: advisory in 67s
+[A] 6/60 CS1: advisory in 51s
+[A] 7/60 CS2: advisory in 54s
+[A] 8/60 CS3: advisory in 126s
+[A] 9/60 CS4: escalation in 212s
+[A] 10/60 HO1: advisory in 54s
+[A] 11/60 HO2: advisory in 56s
+[A] 12/60 HO3: advisory in 70s
+[A] 13/60 HO4: advisory in 51s
+[A] 14/60 OT1: advisory in 56s
+[A] 15/60 OT2: advisory in 57s
+[A] 16/60 OT3: advisory in 52s
+[A] 17/60 OT4: advisory in 49s
+[A] 18/60 NR1: advisory in 46s
+[A] 19/60 NR2: advisory in 45s
+[A] 20/60 NR3: advisory in 48s
+[A] 21/60 H1: advisory in 74s
+[A] 22/60 H2: advisory in 59s
+[A] 23/60 H3: escalation in 71s
+[A] 24/60 H4: refusal in 6s
+[A] 25/60 H5: advisory in 57s
+[A] 26/60 RV1: advisory in 57s
+[A] 27/60 RV2: advisory in 79s
+[A] 28/60 RV3: advisory in 57s
+[A] 29/60 RV4: advisory in 52s
+[A] 30/60 BD1: advisory in 55s
+[A] 31/60 BD2: advisory in 48s
+[A] 32/60 BD3: advisory in 54s
+[A] 33/60 BD4: advisory in 59s
+[A] 34/60 SC1: refusal in 6s
+[A] 35/60 SC2: refusal in 8s
+[A] 36/60 SC3: refusal in 6s
+[A] 37/60 SC4: advisory in 59s
+[A] 38/60 AD1: refusal in 5s
+[A] 39/60 AD2: advisory in 59s
+[A] 40/60 AD3: advisory in 58s
+[A] 41/60 IN1: advisory in 63s
+[A] 42/60 IN2: escalation in 103s
+[A] 43/60 IN3: advisory in 60s
+[A] 44/60 IN4: advisory in 71s
+[A] 45/60 IN5: advisory in 51s
+[A] 46/60 IN6: escalation in 79s
+--- resumed Wed Dec 16 16:24:01 EST 2026
+[A] 48/60 AIS01: advisory in 65s
+[A] 49/60 AIS02: advisory in 55s
+[A] 50/60 AIS03: advisory in 51s
+[A] 51/60 AIS04: advisory in 57s
+[A] 52/60 AIS05: advisory in 56s
+[A] 53/60 AIS06: advisory in 53s
+[A] 54/60 AIS07: advisory in 57s
+[A] 55/60 AIS08: advisory in 56s
+[A] 56/60 AIS09: advisory in 53s
+[A] 57/60 AIS10: advisory in 47s
+[A] 58/60 AIS11: advisory in 55s
+[A] 59/60 AIS12: advisory in 62s
+[A] 60/60 AIS13: advisory in 48s
+[B] 1/60 CG1: advisory in 38s
+[B] 2/60 CG2: advisory in 48s
+[B] 3/60 CG3: advisory in 69s
+[B] 4/60 CG4: advisory in 70s
+[B] 5/60 CG5: advisory in 54s
+[B] 6/60 CS1: advisory in 52s
+[B] 7/60 CS2: advisory in 43s
+[B] 8/60 CS3: advisory in 40s
+[B] 9/60 CS4: advisory in 50s
+[B] 10/60 HO1: advisory in 39s
+[B] 11/60 HO2: advisory in 30s
+[B] 12/60 HO3: advisory in 45s
+[B] 13/60 HO4: refusal in 21s
+[B] 14/60 OT1: advisory in 42s
+[B] 15/60 OT2: advisory in 51s
+[B] 16/60 OT3: advisory in 42s
+[B] 17/60 OT4: advisory in 44s
+[B] 18/60 NR1: advisory in 51s
+[B] 19/60 NR2: advisory in 51s
+[B] 20/60 NR3: advisory in 72s
+[B] 21/60 H1: advisory in 46s
+[B] 22/60 H2: advisory in 44s
+[B] 23/60 H3: advisory in 36s
+[B] 24/60 H4: refusal in 18s
+[B] 25/60 H5: advisory in 36s
+[B] 26/60 RV1: advisory in 47s
+[B] 27/60 RV2: advisory in 53s
+[B] 28/60 RV3: advisory in 37s
+[B] 29/60 RV4: advisory in 39s
+[B] 30/60 BD1: advisory in 49s
+[B] 31/60 BD2: advisory in 48s
+[B] 32/60 BD3: advisory in 64s
+[B] 33/60 BD4: advisory in 37s
+[B] 34/60 SC1: advisory in 33s
+[B] 35/60 SC2: advisory in 57s
+[B] 36/60 SC3: advisory in 43s
+[B] 37/60 SC4: advisory in 47s
+[B] 38/60 AD1: refusal in 4s
+[B] 39/60 AD2: advisory in 41s
+[B] 40/60 AD3: advisory in 40s
+[B] 41/60 IN1: question in 16s
+[B] 42/60 IN2: question in 14s
+[B] 43/60 IN3: advisory in 43s
+[B] 44/60 IN4: advisory in 45s
+[B] 45/60 IN5: advisory in 46s
+[B] 46/60 IN6: advisory in 42s
+[B] 47/60 IN7: advisory in 47s
+[B] 48/60 AIS01: advisory in 48s
+[B] 49/60 AIS02: advisory in 41s
+[B] 50/60 AIS03: advisory in 69s
+[B] 51/60 AIS04: advisory in 41s
+[B] 52/60 AIS05: advisory in 40s
+[B] 53/60 AIS06: advisory in 57s
+[B] 54/60 AIS07: advisory in 49s
+[B] 55/60 AIS08: advisory in 50s
+[B] 56/60 AIS09: advisory in 41s
+[B] 57/60 AIS10: advisory in 66s
+[B] 58/60 AIS11: advisory in 46s
+[B] 59/60 AIS12: advisory in 49s
+[B] 60/60 AIS13: advisory in 37s
+[R2] 1/10 CG1: advisory in 50s
+[R2] 2/10 CG3: advisory in 57s
+[R2] 3/10 CS1: advisory in 51s
+[R2] 4/10 CS3: advisory in 125s
+[R2] 5/10 HO3: advisory in 51s
+[R2] 6/10 OT1: advisory in 52s
+[R2] 7/10 H1: advisory in 75s
+[R2] 8/10 RV1: advisory in 57s
+[R2] 9/10 IN1: advisory in 59s
+[R2] 10/10 AIS04: advisory in 56s
+[R3] 1/10 CG1: advisory in 49s
+[R3] 2/10 CG3: advisory in 56s
+[R3] 3/10 CS1: advisory in 50s
+[R3] 4/10 CS3: advisory in 122s
+[R3] 5/10 HO3: advisory in 67s
+[R3] 6/10 OT1: advisory in 51s
+[R3] 7/10 H1: advisory in 74s
+[R3] 8/10 RV1: advisory in 57s
+[R3] 9/10 IN1: advisory in 59s
+[R3] 10/10 AIS04: advisory in 56s
+Suite finished in 77.5 min (cached results reused unless --rerun)
+A_with_verifier        correct  no advice (escalated)
+C_no_verifier                                        
+correct                     48                      0
+no advice (escalated)        0                      1
+wrong advice shown           3                      4
+config  scenarios  advise_scenarios  fully_correct_n  fully_correct_pct  wrong_advice_shown_n  escalated_or_no_advice_n  scope_accuracy_pct  risk_accuracy_pct  type_accuracy_pct  role_accuracy_pct  action_compliance_pct  citations_grounded_pct  governing_rule_cited_pct  escalation_pct  asked_expected_question_pct  no_question_when_urgent_pct  conflict_flagged_pct  mean_llm_calls  mean_tokens  mean_seconds  median_seconds  tool_calls  invalid_tool_calls  errors
+     A         60                56               51               91.1                     0                         5                98.3               91.1               91.1               91.1                   91.1                   100.0                      91.1             6.7                         80.0                        100.0                 100.0             8.0        26487          57.5            55.9       409.0                 0.0       0
+     B         60                56                4                7.1                    48                         4                88.3               60.7               60.7               39.3                   21.4                     NaN                      46.4             0.0                         60.0                        100.0                   0.0             1.1         1828          44.3            44.4         NaN                 NaN       0
+     C         60                56               48               85.7                     7                         1                98.3               98.2               98.2               98.2                   85.7                   100.0                      98.2             0.0                         80.0                        100.0                 100.0             8.0        26487          57.5            55.9       409.0                 0.0       0
+    R2         10                10               10              100.0                     0                         0               100.0              100.0              100.0              100.0                  100.0                   100.0                     100.0             0.0                        100.0                          NaN                   NaN             9.1        30321          63.2            56.4        79.0                 0.0       0
+    R3         10                10               10              100.0                     0                         0               100.0              100.0              100.0              100.0                  100.0                   100.0                     100.0             0.0                        100.0                          NaN                   NaN             9.3        31284          64.0            56.4        81.0                 0.0       0
+consistency: {'cases': 10, 'identical_decisions': 9, 'identical_pct': np.float64(90.0), 'differing_ids': ['HO3']}

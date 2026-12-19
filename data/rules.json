@@ -1,0 +1,221 @@
+{
+  "source": {
+    "title": "Navigation Rules and Regulations Handbook (corrected 12 August 2024)",
+    "author": "U.S. Coast Guard, Navigation Center",
+    "url": "https://navcen.uscg.gov/sites/default/files/pdf/navRules/Handbook/Nav%20Rules%20Handbook_Corrected_08-12-2024.pdf",
+    "sha256": "dcc7eb6d279be614a4fd4e18cbea6bbf55b44f0322ba0a0a07f2f0265dd633e2",
+    "part": "International Regulations (72 COLREGS), as printed in the handbook",
+    "licence": "U.S. Government work, public domain"
+  },
+  "rules": {
+    "2": {
+      "number": 2,
+      "title": "Responsibility",
+      "handbook_pages": [
+        4
+      ],
+      "paragraphs": [
+        "(a) Nothing in these Rules shall exonerate any vessel, or the owner, master or crew thereof, from the consequences of any neglect to comply with these Rules or of the neglect of any precaution which may be required by the ordinary practice of seamen, or by the special circumstances of the case.",
+        "(b) In construing and complying with these Rules due regard shall be had to all dangers of navigation and collision and to any special circumstances, including the limitations of the vessels involved, which may make a departure from these Rules necessary to avoid immediate danger."
+      ]
+    },
+    "3": {
+      "number": 3,
+      "title": "General Definitions",
+      "handbook_pages": [
+        6,
+        8
+      ],
+      "paragraphs": [
+        "For the purpose of these Rules, except where the context otherwise requires:",
+        "(a) The word vessel includes every description of water craft, including non-displacement craft, WIG craft and seaplanes, used or capable of being used as a means of transportation on water.",
+        "(b) The term power-driven vessel means any vessel propelled by machinery.",
+        "(c) The term sailing vessel means any vessel under sail provided that propelling machinery, if fitted, is not being used.",
+        "(d) The term vessel engaged in fishing means any vessel fishing with nets, lines, trawls or other fishing apparatus which restrict maneuverability, but does not include a vessel fishing with trolling lines or other fishing apparatus which do not restrict maneuverability.",
+        "(e) The word seaplane includes any aircraft designed to maneuver on the water.",
+        "(f) The term vessel not under command means a vessel which through some exceptional circumstance is unable to maneuver as required by these Rules and is therefore unable to keep out of the way of another vessel.",
+        "(g) The term vessel restricted in her ability to maneuver means a vessel which from the nature of her work is restricted in her ability to maneuver as required by these Rules and is therefore unable to keep out of the way of another vessel. The term vessels restricted in their ability to maneuver shall include but not be limited to:",
+        "(i) a vessel engaged in laying, servicing or picking up a navigation mark, submarine cable or pipeline;",
+        "(ii) a vessel engaged in dredging, surveying or underwater operations;",
+        "(iii) a vessel engaged in replenishment or transferring persons, provisions or cargo while underway;",
+        "(iv) a vessel engaged in the launching or recovery of aircraft;",
+        "(v) a vessel engaged in mine clearance operations;",
+        "(vi) a vessel engaged in a towing operation such as severely restricts the towing vessel and her tow in their ability to deviate from their course.",
+        "(h) The term vessel constrained by her draft means a power-driven vessel which, because of her draft in relation to the available depth and width of navigable water is severely restricted in her ability to deviate from the course she is following.",
+        "(i) The word underway means that a vessel is not at anchor, or made fast to the shore, or aground.",
+        "(j) The words length and breadth of a vessel mean her length overall and greatest breadth.",
+        "(k) Vessels shall be deemed to be in sight of one another only when one can be observed visually from the other.",
+        "(l) The term restricted visibility means any condition in which visibility is restricted by fog, mist, falling snow, heavy rainstorms, sandstorms or any other similar causes.",
+        "(m) The term Wing-In-Ground (WIG) craft means a multimodal craft which, in its main operational mode, flies in close proximity to the surface by utilizing surface-effect action."
+      ]
+    },
+    "5": {
+      "number": 5,
+      "title": "Look-out",
+      "handbook_pages": [
+        10
+      ],
+      "paragraphs": [
+        "Every vessel shall at all times maintain a proper look-out by sight and hearing as well as by all available means appropriate in the prevailing circumstances and conditions so as to make a full appraisal of the situation and of the risk of collision."
+      ]
+    },
+    "6": {
+      "number": 6,
+      "title": "Safe Speed",
+      "handbook_pages": [
+        12
+      ],
+      "paragraphs": [
+        "Every vessel shall at all times proceed at a safe speed so that she can take proper and effective action to avoid collision and be stopped within a distance appropriate to the prevailing circumstances and conditions. In determining a safe speed the following factors shall be among those taken into account:",
+        "(a) By all vessels:",
+        "(i) the state of visibility;",
+        "(ii) the traffic density including concentrations of fishing vessels or any other vessels;",
+        "(iii) the maneuverability of the vessel with special reference to stopping distance and turning ability in the prevailing conditions;",
+        "(iv) at night, the presence of background light such as from shore lights or from back scatter of her own lights;",
+        "(v) the state of wind, sea and current, and the proximity of navigational hazards;",
+        "(vi) the draft in relation to the available depth of water.",
+        "(b) Additionally, by vessels with operational radar:",
+        "(i) the characteristics, efficiency and limitations of the radar equipment;",
+        "(ii) any constraints imposed by the radar range scale in use;",
+        "(iii) the effect on radar detection of the sea state, weather and other sources of interference;",
+        "(iv) the possibility that small vessels, ice and other floating objects may not be detected by radar at an adequate range;",
+        "(v) the number, location and movement of vessels detected by radar;",
+        "(vi) the more exact assessment of the visibility that may be possible when radar is used to determine the range of vessels or other objects in the vicinity."
+      ]
+    },
+    "7": {
+      "number": 7,
+      "title": "Risk of Collision",
+      "handbook_pages": [
+        14
+      ],
+      "paragraphs": [
+        "(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is any doubt such risk shall be deemed to exist.",
+        "(b) Proper use shall be made of radar equipment if fitted and operational, including long-range scanning to obtain early warning of risk of collision and radar plotting or equivalent systematic observation of detected objects.",
+        "(c) Assumptions shall not be made on the basis of scanty information, especially scanty radar information.",
+        "(d) In determining if risk of collision exists the following considerations shall be among those taken into account:",
+        "(i) such risk shall be deemed to exist if the compass bearing of an approaching vessel does not appreciably change;",
+        "(ii) such risk may sometimes exist even when an appreciable bearing change is evident, particularly when approaching a very large vessel or a tow or when approaching a vessel at close range."
+      ]
+    },
+    "8": {
+      "number": 8,
+      "title": "Action to Avoid Collision",
+      "handbook_pages": [
+        16
+      ],
+      "paragraphs": [
+        "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive, made in ample time and with due regard to the observance of good seamanship.",
+        "(b) Any alteration of course and/or speed to avoid collision shall, if the circumstances of the case admit, be large enough to be readily apparent to another vessel observing visually or by radar; a succession of small alterations of course and/or speed should be avoided.",
+        "(c) If there is sufficient sea room, alteration of course alone may be the most effective action to avoid a close-quarters situation provided that it is made in good time, is substantial and does not result in another close-quarters situation.",
+        "(d) Action taken to avoid collision with another vessel shall be such as to result in passing at a safe distance. The effectiveness of the action shall be carefully checked until the other vessel is finally past and clear.",
+        "(e) If necessary to avoid collision or allow more time to assess the situation, a vessel shall slacken her speed or take all way off by stopping or reversing her means of propulsion.",
+        "(f) (i) A vessel which, by any of these rules, is required not to impede the passage or safe passage of another vessel shall, when required by the circumstances of the case, take early action to allow sufficient sea room for the safe passage of the other vessel.",
+        "(ii) A vessel required not to impede the passage or safe passage of another vessel is not relieved of this obligation if approaching the other vessel so as to involve risk of collision and shall, when taking action, have full regard to the action which may be required by the rules of this part.",
+        "(iii) A vessel, the passage of which is not to be impeded remains fully obliged to comply with the rules of this part when the two vessels are approaching one another so as to involve risk of collision."
+      ]
+    },
+    "13": {
+      "number": 13,
+      "title": "Overtaking",
+      "handbook_pages": [
+        24
+      ],
+      "paragraphs": [
+        "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overtaken.",
+        "(b) A vessel shall be deemed to be overtaking when coming up with another vessel from a direction more than 22.5° abaft her beam, that is, in such a position with reference to the vessel she is overtaking, that at night she would be able to see only the sternlight of that vessel but neither of her sidelights.",
+        "(c) When a vessel is in any doubt as to whether she is overtaking another, she shall assume that this is the case and act accordingly.",
+        "(d) Any subsequent alteration of the bearing between the two vessels shall not make the overtaking vessel a crossing vessel within the meaning of these Rules or relieve her of the duty of keeping clear of the overtaken vessel until she is finally past and clear."
+      ]
+    },
+    "14": {
+      "number": 14,
+      "title": "Head-on Situation",
+      "handbook_pages": [
+        24
+      ],
+      "paragraphs": [
+        "(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starboard so that each shall pass on the port side of the other.",
+        "(b) Such a situation shall be deemed to exist when a vessel sees the other ahead or nearly ahead and by night she could see the masthead lights of the other in a line or nearly in a line and/or both sidelights and by day she observes the corresponding aspect of the other vessel.",
+        "(c) When a vessel is in any doubt as to whether such a situation exists she shall assume that it does exist and act accordingly."
+      ]
+    },
+    "15": {
+      "number": 15,
+      "title": "Crossing Situation",
+      "handbook_pages": [
+        26
+      ],
+      "paragraphs": [
+        "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the way and shall, if the circumstances of the case admit, avoid crossing ahead of the other vessel."
+      ]
+    },
+    "16": {
+      "number": 16,
+      "title": "Action by Give-way Vessel",
+      "handbook_pages": [
+        26
+      ],
+      "paragraphs": [
+        "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear."
+      ]
+    },
+    "17": {
+      "number": 17,
+      "title": "Action by Stand-on Vessel",
+      "handbook_pages": [
+        26
+      ],
+      "paragraphs": [
+        "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed.",
+        "(ii) The latter vessel may, however, take action to avoid collision by her maneuver alone, as soon as it becomes apparent to her that the vessel required to keep out of the way is not taking appropriate action in compliance with these Rules.",
+        "(b) When, from any cause, the vessel required to keep her course and speed finds herself so close that collision cannot be avoided by the action of the give-way vessel alone, she shall take such action as will best aid to avoid collision.",
+        "(c) A power-driven vessel which takes action in a crossing situation in accordance with subparagraph (a)(ii) of this Rule to avoid collision with another power-driven vessel shall, if the circumstances of the case admit, not alter course to port for a vessel on her own port side.",
+        "(d) This Rule does not relieve the give-way vessel of her obligation to keep out of the way."
+      ]
+    },
+    "18": {
+      "number": 18,
+      "title": "Responsibilities Between Vessels",
+      "handbook_pages": [
+        28
+      ],
+      "paragraphs": [
+        "Except where Rules 9, 10 and 13 otherwise require:",
+        "(a) A power-driven vessel underway shall keep out of the way of:",
+        "(i) a vessel not under command;",
+        "(ii) a vessel restricted in her ability to maneuver;",
+        "(iii) a vessel engaged in fishing;",
+        "(iv) a sailing vessel.",
+        "(b) A sailing vessel underway shall keep out of the way of:",
+        "(i) a vessel not under command;",
+        "(ii) a vessel restricted in her ability to maneuver;",
+        "(iii) a vessel engaged in fishing.",
+        "(c) A vessel engaged in fishing when underway shall, so far as possible, keep out of the way of:",
+        "(i) a vessel not under command;",
+        "(ii) a vessel restricted in her ability to maneuver.",
+        "(d) (i) Any vessel other than a vessel not under command or a vessel restricted in her ability to maneuver shall, if the circumstances of the case admit, avoid impeding the safe passage of a vessel constrained by her draft, exhibiting the signals in Rule 28.",
+        "(ii) A vessel constrained by her draft shall navigate with particular caution having full regard to her special condition.",
+        "(e) A seaplane on the water shall, in general, keep well clear of all vessels and avoid impeding their navigation. In circumstances, however, where risk of collision exists, she shall comply with the Rules of this Part.",
+        "(f) (i) A WIG craft shall, when taking off, landing and in flight near the surface, keep well clear of all other vessels and avoid impeding their navigation;",
+        "(ii) A WIG craft operating on the water surface shall comply with the Rules of this Part as a power-driven vessel."
+      ]
+    },
+    "19": {
+      "number": 19,
+      "title": "Conduct of Vessels in Restricted Visibility",
+      "handbook_pages": [
+        30
+      ],
+      "paragraphs": [
+        "(a) This Rule applies to vessels not in sight of one another when navigating in or near an area of restricted visibility.",
+        "(b) Every vessel shall proceed at a safe speed adapted to the prevailing circumstances and conditions of restricted visibility. A power-driven vessel shall have her engines ready for immediate maneuver.",
+        "(c) Every vessel shall have due regard to the prevailing circumstances and conditions of restricted visibility when complying with the Rules of Section I of this part.",
+        "(d) A vessel which detects by radar alone the presence of another vessel shall determine if a close-quarters situation is developing and/or risk of collision exists. If so, she shall take avoiding action in ample time, provided that when such action consists of an alteration of course, so far as possible the following shall be avoided:",
+        "(i) an alteration of course to port for a vessel forward of the beam, other than for a vessel being overtaken;",
+        "(ii) an alteration of course towards a vessel abeam or abaft the beam.",
+        "(e) Except where it has been determined that a risk of collision does not exist, every vessel which hears apparently forward of her beam the fog signal of another vessel, or which cannot avoid a close-quarters situation with another vessel forward of her beam, shall reduce her speed to the minimum at which she can be kept on course. She shall if necessary take all her way off and in any event navigate with extreme caution until danger of collision is over."
+      ]
+    }
+  }
+}

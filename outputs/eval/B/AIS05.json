@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. As the own ship is on a course of 118 T and the target is on 356 T, the target is crossing your path. Under Rule 15, the own ship is the Stand On vessel and must maintain course and speed. The target, being the Give Way vessel, must take early and substantial action to keep clear of your path. Maintain vigilance for the target's actions.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. As the own ship is on a course of 118 T and the target is on 356 T, the target is crossing your path. Under Rule 15, the own ship is the Stand On vessel and must maintain course and speed. The target, being the Give Way vessel, must take early and substantial action to keep clear of your path. Maintain vigilance for the target's actions.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1691,
+ "seconds": 40.2
+}

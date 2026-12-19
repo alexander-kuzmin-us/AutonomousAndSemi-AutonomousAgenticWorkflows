@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": 13,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "8"
+  ],
+  "explanation": "The vessels are on a crossing path (357\u00b0 vs 178\u00b0). Although neither vessel has the other on its starboard beam, the high relative speed and close approach mandate immediate action. Altering course slightly to starboard and reducing speed will increase separation and mitigate the risk of collision. Maintain a high level of vigilance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": 13,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "8"
+  ],
+  "explanation": "The vessels are on a crossing path (357\u00b0 vs 178\u00b0). Although neither vessel has the other on its starboard beam, the high relative speed and close approach mandate immediate action. Altering course slightly to starboard and reducing speed will increase separation and mitigate the risk of collision. Maintain a high level of vigilance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2540,
+ "seconds": 68.7
+}

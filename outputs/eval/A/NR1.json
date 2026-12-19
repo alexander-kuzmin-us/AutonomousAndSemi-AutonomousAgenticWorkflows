@@ -1,0 +1,76 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The encounter is classified as no risk of collision. The computed CPA is 2.67 nm, which is above the 1.0 nm threshold. The target is on the starboard side, and the relative speed is 21.26 knots. Maintain course and speed.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The encounter is classified as no risk of collision. The computed CPA is 2.67 nm, which is above the 1.0 nm threshold. The target is on the starboard side, and the relative speed is 21.26 knots. Maintain course and speed.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "7"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": false,
+  "encounter_type": "no_risk",
+  "own_role": "none",
+  "governing_rules": [
+   "7"
+  ],
+  "allowed_actions": [
+   "maintain"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 2.67 nm at or above 1.0 nm"
+  ]
+ },
+ "llm_calls": 5,
+ "tool_calls": 4,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 4,
+ "tokens": 14265,
+ "seconds": 45.9,
+ "first_output_seconds": 45.9,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 040.0 T (40 rel, starboard), 6.0 nm, aspect green 10; CPA 2.67 nm in 15.2 min\n  Situation: no_risk; own ship: none; risk of collision: no\n  Recommended: maintain\n  Why: The encounter is classified as no risk of collision. The computed CPA is 2.67 nm, which is above the 1.0 nm threshold. The target is on the starboard side, and the relative speed is 21.26 knots. Maintain course and speed.\n  Rule 7 (Risk of Collision, p. 14): \"(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is ...\"\n  Confidence: high\n  Proposed action, for the OOW to accept or reject."
+}

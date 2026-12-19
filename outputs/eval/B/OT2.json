@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": 12,
+  "cpa_nm": 0.3,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The target vessel is on your port side (105 degrees bearing vs 090 course). Under Rule 15, you must keep clear of the target. You are the give way vessel and must take early and substantial action (Rule 16). Altering course to starboard and reducing speed will ensure a safe passing distance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": 12,
+  "cpa_nm": 0.3,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The target vessel is on your port side (105 degrees bearing vs 090 course). Under Rule 15, you must keep clear of the target. You are the give way vessel and must take early and substantial action (Rule 16). Altering course to starboard and reducing speed will ensure a safe passing distance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1966,
+ "seconds": 50.5
+}

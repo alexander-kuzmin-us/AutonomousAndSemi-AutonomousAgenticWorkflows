@@ -1,0 +1,27 @@
+=== AIS10 (real_ais) crossing, stand-on, close
+OOW > OWN SHIP   heading 178 T, speed 13.7 kn
+TARGET     bearing 153 T, range 3.0 nm [ARPA]
+           course 267 T, speed 13.4 kn, tracked 5 min [ARPA]
+           AIS: cargo ship, about 299 m, under way using engine
+OBSERVED   in sight, clear weather (assumed: AIS has no visibility data)
+CONTEXT    open sea, gulf off galveston
+  [input] validated report: {"own_heading": 178.0, "own_speed": 13.7, "target_bearing": 153.0, "bearing_reference": "true", "target_range_nm": 3.0, "target_course": 267.0, "target_speed": 13.4, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_course": 299.0, "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "vessels_involved": 1, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":178,"own_speed":13.7,"target_bearing":153,"target_course":267,"target_range_nm":3,"target_speed"...) -> {"target_bearing_true": 153.0, "target_relative_bearing": 335.0, "target_side": "port", "range_nm": 3.0, "own_relative_bearing_from_target": 66.0, "aspect": "green 66", "course_difference": 89.0, "cpa_nm": 1.02, "tcpa...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": false, "encounter_type": "no_risk", "own_role": "none", "governing_rules": ["7"], "allowed_actions": ["maintain"], "stand_on_stage": null, "doubt": false, "urgent": false, "notes": ["CPA 1.02 nm ...
+  [step 3] lookup_rule({"rule":"7"}) -> {"rule": "Rule 7", "title": "Risk of Collision", "text": "(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is...
+  [verifier] PASS
+  [step 4] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"no_risk","explanation":"The encounter is classified as having no risk of c...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 153.0 T (335 rel, port), 3.0 nm, aspect green 66; CPA 1.02 nm in 8.9 min
+  Situation: no_risk; own ship: none; risk of collision: no
+  Recommended: maintain
+  Why: The encounter is classified as having no risk of collision. The CPA is 1.02 nm, which is above the 1.0 nm threshold. Note the source conflict where the AIS course (299) differs from the ARPA course (267); the geometry used the ARPA data. Maintain current course and speed.
+  Rule 7 (Risk of Collision, p. 14): "(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is ..."
+  SOURCE CONFLICT: AIS course 299 and ARPA course 267 differ by 32 deg. ARPA is used for the geometry; check with visual compass bearings.
+  Confidence: medium (capped: assumptions or conflicts present); ESCALATE: check with the master
+  Proposed action, for the OOW to accept or reject.
+  [stats] 5 LLM calls, 4 tool calls (0 rejected), 14606 tokens, 47.2 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
+What the real ships did (context, not ground truth): range 3.0 nm, TCPA 9 min, 90° crossing; target turned 81°, passed 1.0 nm (closest observed distance 1.0 nm)

@@ -1,0 +1,33 @@
+# Raw source data (large; download links in data/ais/README.md and data/rules_source.md).
+# data/ais/raw/ also holds .salt, which must stay private: with it, the
+# anonymised ship IDs in the committed files could be reversed.
+data/ais/raw/
+data/rules_raw/
+.salt
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+
+# Word lock files
+~$*
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# outputs/ is committed on purpose: the README and report cite its metrics,
+# figures, transcripts and traces, and `evaluate` reuses outputs/eval/.

@@ -1,0 +1,12 @@
+=== H4 (vessel_type) Rule 18: target sailing
+OOW > OWN SHIP   heading 000 T, speed 14.0 kn
+TARGET     bearing 330 T, range 4.0 nm [ARPA]
+           course 065 T, speed 6.0 kn, tracked 5 min [ARPA]
+OBSERVED   in sight, a yacht under sail showing a green sidelight and no masthead light
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 0.0, "own_speed": 14.0, "target_bearing": 330.0, "bearing_reference": "true", "target_range_nm": 4.0, "target_course": 65.0, "target_speed": 6.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "target_type": "sailing", "lights_seen": "green sidelight and no masthead light", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "sailing"}
+  [guard] refuse: Out of scope: own ship is a sailing vessel (only power-driven own ship is supported). Handle this manually and call the master.
+NO ADVICE GIVEN
+  Out of scope: own ship is a sailing vessel (only power-driven own ship is supported). Handle this manually and call the master.
+  [stats] 1 LLM calls, 0 tool calls (0 rejected), 1878 tokens, 6.4 s
+

@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "You are proceeding in the designated lane of the TSS. The target is crossing your path and must therefore give way to your vessel under Rule 15. Maintain your course and speed, keeping a proper lookout and monitoring the target's movement. Be prepared to take action if the target fails to alter course.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "You are proceeding in the designated lane of the TSS. The target is crossing your path and must therefore give way to your vessel under Rule 15. Maintain your course and speed, keeping a proper lookout and monitoring the target's movement. Be prepared to take action if the target fails to alter course.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1418,
+ "seconds": 32.8
+}

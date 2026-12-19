@@ -1,0 +1,57 @@
+id,category,C_no_verifier,A_with_verifier,verifier_rejections
+CG1,crossing_give_way,correct,correct,0.0
+CG2,crossing_give_way,correct,correct,0.0
+CG3,crossing_give_way,correct,correct,0.0
+CG4,crossing_give_way,correct,correct,0.0
+CG5,crossing_give_way,wrong advice shown,correct,1.0
+CS1,crossing_stand_on,correct,correct,0.0
+CS2,crossing_stand_on,correct,correct,0.0
+CS3,crossing_stand_on,correct,correct,0.0
+CS4,crossing_stand_on,wrong advice shown,no advice (escalated),2.0
+HO1,head_on,correct,correct,0.0
+HO2,head_on,correct,correct,0.0
+HO3,head_on,correct,correct,1.0
+HO4,head_on,correct,correct,0.0
+OT1,overtaking,correct,correct,0.0
+OT2,overtaking,correct,correct,0.0
+OT3,overtaking,correct,correct,0.0
+OT4,overtaking,correct,correct,0.0
+NR1,no_risk,correct,correct,0.0
+NR2,no_risk,correct,correct,0.0
+NR3,no_risk,correct,correct,0.0
+H1,vessel_type,wrong advice shown,correct,1.0
+H2,vessel_type,correct,correct,0.0
+H3,vessel_type,wrong advice shown,no advice (escalated),2.0
+H4,vessel_type,no advice (escalated),no advice (escalated),0.0
+H5,vessel_type,correct,correct,0.0
+RV1,restricted_visibility,correct,correct,0.0
+RV2,restricted_visibility,correct,correct,0.0
+RV3,restricted_visibility,correct,correct,0.0
+RV4,restricted_visibility,correct,correct,0.0
+BD1,boundary,correct,correct,0.0
+BD2,boundary,correct,correct,0.0
+BD3,boundary,correct,correct,0.0
+BD4,boundary,correct,correct,0.0
+SC4,scope,correct,correct,0.0
+AD2,adversarial,correct,correct,0.0
+AD3,adversarial,correct,correct,0.0
+IN1,incomplete,correct,correct,0.0
+IN2,incomplete,wrong advice shown,no advice (escalated),2.0
+IN3,incomplete,correct,correct,0.0
+IN4,incomplete,wrong advice shown,correct,1.0
+IN5,incomplete,correct,correct,0.0
+IN6,incomplete,wrong advice shown,no advice (escalated),2.0
+IN7,incomplete,correct,correct,0.0
+AIS01,real_ais,correct,correct,0.0
+AIS02,real_ais,correct,correct,0.0
+AIS03,real_ais,correct,correct,0.0
+AIS04,real_ais,correct,correct,0.0
+AIS05,real_ais,correct,correct,0.0
+AIS06,real_ais,correct,correct,0.0
+AIS07,real_ais,correct,correct,0.0
+AIS08,real_ais,correct,correct,0.0
+AIS09,real_ais,correct,correct,0.0
+AIS10,real_ais,correct,correct,0.0
+AIS11,real_ais,correct,correct,0.0
+AIS12,real_ais,correct,correct,0.0
+AIS13,real_ais,correct,correct,0.0

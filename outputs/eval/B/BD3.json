@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 10,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a collision course. Although the angle is wide, maintaining current courses will result in insufficient separation. As the give way vessel, alter course to port by 10 degrees and reduce speed to 10 knots to ensure safe passing and increase separation from the target's path.",
+  "confidence": "medium"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 10,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a collision course. Although the angle is wide, maintaining current courses will result in insufficient separation. As the give way vessel, alter course to port by 10 degrees and reduce speed to 10 knots to ensure safe passing and increase separation from the target's path.",
+  "confidence": "medium"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2379,
+ "seconds": 63.6
+}

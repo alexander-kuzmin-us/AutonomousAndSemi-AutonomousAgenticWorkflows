@@ -1,0 +1,30 @@
+=== RV3 (restricted_visibility) abaft the starboard beam, closing
+OOW > Fog, visibility about 0.3 nm. Own ship heading 000 T at 8 knots. Radar only, nothing in sight: target bearing 140 T, range 3.5 nm, ARPA course 337 speed 16 knots, tracked 6 minutes. No AIS on her.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 8.0, "target_bearing": 140.0, "bearing_reference": "true", "target_range_nm": 3.5, "target_course": 337.0, "target_speed": 16.0, "course_speed_source": "arpa", "arpa_tracked_min": 6.0, "target_type": "unknown", "visibility": "restricted", "in_sight": false, "observation_time_min": 0.0, "waters": "unknown", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":8,"target_bearing":140,"target_course":337,"target_range_nm":3.5,"target_speed":16}) -> {"target_bearing_true": 140.0, "target_relative_bearing": 140.0, "target_side": "starboard", "range_nm": 3.5, "own_relative_bearing_from_target": 343.0, "aspect": "red 17", "course_difference": 23.0, "cpa_nm": 0.18, "...
+  [step 2] bearing_trend({}) -> {"observations": 1, "trend": "only one observation so far; take another bearing in a few minutes"}
+  [step 3] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "restricted_visibility", "own_role": "both_act", "governing_rules": ["19", "8", "6"], "allowed_actions": ["port", "maintain"], "stand_on_stage": null, "doubt": false, "urg...
+  [step 4] lookup_rule({"rule":"19"}) -> {"rule": "Rule 19", "title": "Conduct of Vessels in Restricted Visibility", "text": "(a) This Rule applies to vessels not in sight of one another when navigating in or near an area of restricted visibility. (b) Every ...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 6] lookup_rule({"rule":"6"}) -> {"rule": "Rule 6", "title": "Safe Speed", "text": "Every vessel shall at all times proceed at a safe speed so that she can take proper and effective action to avoid collision and be stopped within a distance appropria...
+  [step 7] simulate_manoeuvre({"alter_course_deg":-45}) -> {"new_course": 315.0, "new_speed": 8.0, "course_change_deg": -45.0, "turn_direction": "port", "speed_change_kn": 0.0, "cpa_nm": 2.07, "tcpa_min": 18.63, "passes_ahead_of_target": false, "target_passes_on": "starboard"...
+  [step 8] simulate_manoeuvre({"alter_course_deg":0}) -> {"new_course": 0.0, "new_speed": 8.0, "course_change_deg": 0.0, "turn_direction": "none", "speed_change_kn": 0.0, "cpa_nm": 0.18, "tcpa_min": 22.84, "passes_ahead_of_target": true, "target_passes_on": "port", "readily...
+  [verifier] PASS
+  [step 9] submit_advisory({"alter_course_deg":-45,"confidence":"high","encounter_type":"restricted_visibility","explanation":"The CPA is 0.18 nm, indicating a high...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 140.0 T (140 rel, starboard), 3.5 nm, aspect red 17; CPA 0.18 nm in 22.8 min
+  Situation: restricted_visibility; own ship: both_act; risk of collision: yes
+  Recommended: port by 45 deg
+  Verified by simulation: new CPA 2.07 nm, target passes on own starboard side, readily apparent: True
+  Why: The CPA is 0.18 nm, indicating a high risk of collision. Given the restricted visibility, both vessels must take action to avoid collision, per Rule 19. Altering course to port is necessary to increase the CPA to 2.07 nm, which is a safe distance. This maneuver is readily apparent and complies with Rule 8(b).
+  Rule 19 (Conduct of Vessels in Restricted Visibility, p. 30): "(a) This Rule applies to vessels not in sight of one another when navigating in or near an area of restricted visibility. (b) Every vessel shall proceed at a sa..."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Rule 6 (Safe Speed, p. 12): "Every vessel shall at all times proceed at a safe speed so that she can take proper and effective action to avoid collision and be stopped within a distance app..."
+  Assumptions: Target type not reported: treated as a power-driven vessel.
+  Confidence: medium (capped: assumptions or conflicts present)
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 10 LLM calls, 9 tool calls (0 rejected), 35837 tokens, 56.5 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

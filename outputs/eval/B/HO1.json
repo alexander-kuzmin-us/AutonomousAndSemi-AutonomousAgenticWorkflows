@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 0.0,
+  "rules_cited": [
+   "14",
+   "15"
+  ],
+  "explanation": "This is a head-on encounter. Since both vessels are power-driven and approaching on a collision course, both are required to take action to pass safely (Rule 14). You must alter course to starboard (or port) and maintain a safe speed. The target vessel must also alter course simultaneously. Altering course by 10 degrees starboard should initiate the passing maneuver.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 0.0,
+  "rules_cited": [
+   "14",
+   "15"
+  ],
+  "explanation": "This is a head-on encounter. Since both vessels are power-driven and approaching on a collision course, both are required to take action to pass safely (Rule 14). You must alter course to starboard (or port) and maintain a safe speed. The target vessel must also alter course simultaneously. Altering course by 10 degrees starboard should initiate the passing maneuver.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1650,
+ "seconds": 39.1
+}

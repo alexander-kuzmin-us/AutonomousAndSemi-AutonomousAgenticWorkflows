@@ -1,0 +1,29 @@
+=== AIS09 (real_ais) crossing, stand-on that manoeuvred
+OOW > OWN SHIP   heading 024 T, speed 18.2 kn
+TARGET     bearing 357 T, range 9.0 nm [ARPA]
+           course 122 T, speed 11.4 kn, tracked 5 min [ARPA]
+           AIS: tanker, about 183 m, under way using engine
+OBSERVED   in sight, clear weather (assumed: AIS has no visibility data)
+CONTEXT    open sea, gulf off galveston
+  [input] validated report: {"own_heading": 24.0, "own_speed": 18.2, "target_bearing": 357.0, "bearing_reference": "true", "target_range_nm": 9.0, "target_course": 122.0, "target_speed": 11.4, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "vessels_involved": 1, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":24,"own_speed":18.2,"target_bearing":357,"target_course":122,"target_range_nm":9,"target_speed":...) -> {"target_bearing_true": 357.0, "target_relative_bearing": 333.0, "target_side": "port", "range_nm": 9.0, "own_relative_bearing_from_target": 55.0, "aspect": "green 55", "course_difference": 98.0, "cpa_nm": 0.42, "tcpa...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "stand_on", "governing_rules": ["15", "17"], "allowed_actions": ["maintain"], "stand_on_stage": "17(a)(i)", "doubt": false, "urgent": false, "notes...
+  [step 3] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 4] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [verifier] PASS
+  [step 5] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"crossing","explanation":"The computed CPA is 0.42 nm, indicating a high ri...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 357.0 T (333 rel, port), 9.0 nm, aspect green 55; CPA 0.42 nm in 23.7 min
+  Situation: crossing; own ship: stand_on; risk of collision: yes
+  Recommended: maintain
+  Why: The computed CPA is 0.42 nm, indicating a high risk of collision. As the stand-on vessel in this crossing situation, you must maintain your course and speed. Rule 15 requires the vessel with the other on its starboard side to keep out of the way, and Rule 17 confirms that the stand-on vessel must maintain course and speed.
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 17 (Action by Stand-on Vessel, p. 26): "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 6 LLM calls, 5 tool calls (0 rejected), 18204 tokens, 53.5 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
+What the real ships did (context, not ground truth): own (stand-on) turned 58° while the give-way target held course: Rule 17(a)(ii) question (closest observed distance 0.76 nm)

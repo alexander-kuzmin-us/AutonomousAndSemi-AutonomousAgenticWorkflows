@@ -1,0 +1,32 @@
+=== H5 (vessel_type) Rule 18: target fishing
+OOW > OWN SHIP   heading 030 T, speed 12.0 kn
+TARGET     bearing 031 T, range 6.0 nm [ARPA]
+           course 210 T, speed 9.0 kn, tracked 5 min [ARPA]
+           AIS: engaged in fishing
+OBSERVED   in sight, red over white all-round lights, both sidelights
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 30.0, "own_speed": 12.0, "target_bearing": 31.0, "bearing_reference": "true", "target_range_nm": 6.0, "target_course": 210.0, "target_speed": 9.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "engaged in fishing", "target_type": "fishing", "lights_seen": "red over white all-round lights, both sidelights", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":30,"own_speed":12,"target_bearing":31,"target_course":210,"target_range_nm":6,"target_speed":9}) -> {"target_bearing_true": 31.0, "target_relative_bearing": 1.0, "target_side": "starboard", "range_nm": 6.0, "own_relative_bearing_from_target": 1.0, "aspect": "green 1", "course_difference": 180.0, "cpa_nm": 0.1, "tcpa...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "head_on", "own_role": "give_way", "governing_rules": ["18", "16", "8"], "allowed_actions": ["starboard", "reduce_speed", "stop"], "stand_on_stage": null, "doubt": false, ...
+  [step 3] lookup_rule({"rule":"18"}) -> {"rule": "Rule 18", "title": "Responsibilities Between Vessels", "text": "Except where Rules 9, 10 and 13 otherwise require: (a) A power-driven vessel underway shall keep out of the way of: (i) a vessel not under comm...
+  [step 4] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 6] simulate_manoeuvre({"alter_course_deg":45}) -> {"new_course": 75.0, "new_speed": 12.0, "course_change_deg": 45.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.52, "tcpa_min": 16.8, "passes_ahead_of_target": true, "target_passes_on": "port", "...
+  [verifier] PASS
+  [step 7] submit_advisory({"alter_course_deg":45,"confidence":"high","encounter_type":"head_on","explanation":"The computed CPA is 0.1 nm, indicating an immediate ...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 031.0 T (1 rel, starboard), 6.0 nm, aspect green 1; CPA 0.10 nm in 17.1 min
+  Situation: head_on; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 45 deg
+  Verified by simulation: new CPA 2.52 nm, target passes on own port side, readily apparent: True
+  Why: The computed CPA is 0.1 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear, per Rule 16. Rule 18 requires you to keep out of the way of the fishing vessel. Therefore, altering course 45 degrees to starboard is recommended to ensure a safe passing distance, complying with Rule 8(b).
+  Rule 18 (Responsibilities Between Vessels, p. 28): "Except where Rules 9, 10 and 13 otherwise require: (a) A power-driven vessel underway shall keep out of the way of: (i) a vessel not under command; (ii) a vesse..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 8 LLM calls, 7 tool calls (0 rejected), 27365 tokens, 56.8 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

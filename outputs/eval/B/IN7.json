@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the target is on your starboard side (045 T bearing) and on a crossing course (274 T), you are the give-way vessel (Rule 15). You must take immediate action to avoid collision. Given your extreme speed, the priority is to reduce speed significantly to allow time for safe maneuvering, while maintaining a clear path for the stand-on vessel. Reduce speed and prepare to alter course as necessary.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the target is on your starboard side (045 T bearing) and on a crossing course (274 T), you are the give-way vessel (Rule 15). You must take immediate action to avoid collision. Given your extreme speed, the priority is to reduce speed significantly to allow time for safe maneuvering, while maintaining a clear path for the stand-on vessel. Reduce speed and prepare to alter course as necessary.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1874,
+ "seconds": 46.7
+}

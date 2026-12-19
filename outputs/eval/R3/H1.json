@@ -1,0 +1,91 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.25 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear of the fishing vessel, per Rule 18(a)(iii). Reducing speed to 6 knots increases the CPA to 1.42 nm and ensures the own vessel passes astern of the target, complying with Rule 15.",
+  "new_speed_kn": 6,
+  "own_role": "give_way",
+  "recommended_action": "reduce_speed",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "18",
+   "16",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.25 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear of the fishing vessel, per Rule 18(a)(iii). Altering course 50 degrees to starboard increases the CPA to 2.95 nm, which is a safe distance. This action complies with Rule 16 and Rule 8(b).",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "18",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "fishing",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "16",
+  "18",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "Own ship would cross ahead of the other vessel (Rule 15). Choose an action that passes astern."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "governing_rules": [
+   "18",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.25 nm under 1.0 nm",
+   "Rule 18(a): a power-driven vessel keeps out of the way of a fishing vessel"
+  ]
+ },
+ "llm_calls": 10,
+ "tool_calls": 9,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 9,
+ "tokens": 37915,
+ "seconds": 74.0,
+ "first_output_seconds": 74.0,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 341.0 T (341 rel, port), 4.0 nm, aspect green 71; CPA 0.25 nm in 18.4 min\n  Situation: crossing; own ship: give_way; risk of collision: yes\n  Recommended: reduce_speed, speed 6.0 kn\n  Verified by simulation: new CPA 1.42 nm, target passes on own starboard side, readily apparent: True\n  Why: The CPA is 0.25 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear of the fishing vessel, per Rule 18(a)(iii). Reducing speed to 6 knots increases the CPA to 1.42 nm and ensures the own vessel passes astern of the target, complying with Rule 15.\n  Rule 18 (Responsibilities Between Vessels, p. 28): \"Except where Rules 9, 10 and 13 otherwise require: (a) A power-driven vessel underway shall keep out of the way of: (i) a vessel not under command; (ii) a vesse...\"\n  Rule 16 (Action by Give-way Vessel, p. 26): \"Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear....\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

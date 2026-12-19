@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.22,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the target vessel is on your port side (090\u00b0 relative to 150\u00b0), you are the stand-on vessel. Maintain your course and speed, and monitor the target vessel. The target must take action to keep clear of your path.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.22,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the target vessel is on your port side (090\u00b0 relative to 150\u00b0), you are the stand-on vessel. Maintain your course and speed, and monitor the target vessel. The target must take action to keep clear of your path.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1733,
+ "seconds": 42.7
+}

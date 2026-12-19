@@ -1,0 +1,36 @@
+=== IN1 (incomplete) radar only: needs a second observation; plot_target
+OOW > Heading 000 T, 12 knots, clear night. New radar contact bearing 050 T, range 7.0 nm. No ARPA track yet, no AIS.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 50.0, "bearing_reference": "true", "target_range_nm": 7.0, "course_speed_source": "none", "target_type": "unknown", "visibility": "good", "observation_time_min": 0.0, "waters": "unknown", "own_vessel_type": "power_driven"}
+  [guard] ask: Missing or implausible: target_motion
+QUESTION: I have no course or speed for the target. Can you give me her course and speed (ARPA or AIS), or a second bearing and range about 3 minutes after the first?
+  [stats] 1 LLM calls, 0 tool calls (0 rejected), 1779 tokens, 4.7 s
+
+OOW > 3 minutes later: bearing 050.2 T, range 6.21 nm.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 50.2, "bearing_reference": "true", "target_range_nm": 6.21, "course_speed_source": "none", "target_type": "unknown", "visibility": "good", "observation_time_min": 3.0, "waters": "unknown", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] plot_target({}) -> {"target_course": 277.28, "target_speed": 11.92, "observations_used": 2, "elapsed_min": 3.0, "residual_nm": 0.0, "note": "Assumes own ship held course and speed between observations."}
+  [step 2] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":12,"target_bearing":50.2,"target_course":277.28,"target_range_nm":6.21,"target_spe...) -> {"target_bearing_true": 50.2, "target_relative_bearing": 50.2, "target_side": "starboard", "range_nm": 6.21, "own_relative_bearing_from_target": 312.92, "aspect": "red 47", "course_difference": 82.72, "cpa_nm": 0.19, ...
+  [step 3] bearing_trend({}) -> {"observations": 2, "minutes_between_first_and_last": 3.0, "bearing_change_deg": 0.2, "range_change_nm": -0.79, "bearing_steady": true, "closing": true, "meaning": "steady bearing and closing range: risk of collision ...
+  [step 4] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "give_way", "governing_rules": ["15", "16", "8"], "allowed_actions": ["starboard", "reduce_speed", "stop"], "stand_on_stage": null, "doubt": false,...
+  [step 5] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 6] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 7] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 8] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 50.0, "new_speed": 12.0, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.46, "tcpa_min": 15.61, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [verifier] PASS
+  [step 9] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"crossing","explanation":"The geometry indicates a high risk of collision, wi...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 050.2 T (50 rel, starboard), 6.2 nm, aspect red 47; CPA 0.19 nm in 23.6 min
+  Situation: crossing; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 50 deg
+  Verified by simulation: new CPA 2.46 nm, target passes on own port side, readily apparent: True
+  Why: The geometry indicates a high risk of collision, with a CPA of 0.19 nm. As the give-way vessel, you must take substantial action to avoid crossing ahead of the target. Altering course 50 degrees to starboard will increase the CPA to 2.46 nm, which is a safe distance.
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Assumptions: Target type not reported: treated as a power-driven vessel.
+  Confidence: medium (capped: assumptions or conflicts present)
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 10 LLM calls, 9 tool calls (0 rejected), 33768 tokens, 54.5 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

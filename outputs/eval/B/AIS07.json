@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": 7,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Since your course (191 T) is significantly to the port side of the target's course (053 T), you are the give-way vessel under Rule 15. The target is also much faster (20.7 kn vs 9.4 kn). You must immediately alter course to starboard and reduce speed to safely pass the target, which must stand on. Maintain a clear passing distance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": 7,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Since your course (191 T) is significantly to the port side of the target's course (053 T), you are the give-way vessel under Rule 15. The target is also much faster (20.7 kn vs 9.4 kn). You must immediately alter course to starboard and reduce speed to safely pass the target, which must stand on. Maintain a clear passing distance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1962,
+ "seconds": 49.3
+}

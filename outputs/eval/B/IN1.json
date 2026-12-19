@@ -1,0 +1,13 @@
+{
+ "final_outcome": "question",
+ "advisory": null,
+ "baseline_raw": {
+  "question": "What is the own ship's current course and speed?"
+ },
+ "questions_text": [
+  "What is the own ship's current course and speed?"
+ ],
+ "llm_calls": 2,
+ "tokens": 1370,
+ "seconds": 15.6
+}

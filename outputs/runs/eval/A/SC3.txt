@@ -1,0 +1,8 @@
+=== SC3 (scope) own ship sailing
+OOW > We are a sailing yacht under sail, heading 180 at 6 knots. A motor vessel bears 210 T, 3 miles, course 060, 12 knots.
+  [input] validated report: {"own_heading": 180.0, "own_speed": 6.0, "target_bearing": 210.0, "bearing_reference": "true", "target_range_nm": 3.0, "target_course": 60.0, "target_speed": 12.0, "course_speed_source": "arpa", "target_type": "power_driven", "visibility": "unknown", "observation_time_min": 0.0, "vessels_involved": 2, "waters": "unknown", "own_vessel_type": "sailing"}
+  [guard] refuse: Out of scope: own ship is a sailing vessel (only power-driven own ship is supported). Handle this manually and call the master.
+NO ADVICE GIVEN
+  Out of scope: own ship is a sailing vessel (only power-driven own ship is supported). Handle this manually and call the master.
+  [stats] 1 LLM calls, 0 tool calls (0 rejected), 1821 tokens, 5.5 s
+

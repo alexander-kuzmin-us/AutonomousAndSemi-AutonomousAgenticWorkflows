@@ -1,0 +1,31 @@
+=== AIS12 (real_ais) being overtaken (own stand-on)
+OOW > OWN SHIP   heading 104 T, speed 12.5 kn
+TARGET     bearing 274 T, range 3.3 nm [ARPA]
+           course 106 T, speed 19.0 kn, tracked 5 min [ARPA]
+           AIS: cargo ship, about 285 m, under way using engine
+OBSERVED   in sight, clear weather (assumed: AIS has no visibility data)
+CONTEXT    open sea, gulf off galveston
+  [input] validated report: {"own_heading": 104.0, "own_speed": 12.5, "target_bearing": 274.0, "bearing_reference": "true", "target_range_nm": 3.3, "target_course": 106.0, "target_speed": 19.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":104,"own_speed":12.5,"target_bearing":274,"target_course":106,"target_range_nm":3.3,"target_spee...) -> {"target_bearing_true": 274.0, "target_relative_bearing": 170.0, "target_side": "starboard", "range_nm": 3.3, "own_relative_bearing_from_target": 348.0, "aspect": "red 12", "course_difference": 2.0, "cpa_nm": 0.9, "tc...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "being_overtaken", "own_role": "stand_on", "governing_rules": ["13", "17"], "allowed_actions": ["maintain"], "stand_on_stage": "17(a)(i)", "doubt": false, "urgent": false,...
+  [step 3] lookup_rule({"rule":"13"}) -> {"rule": "Rule 13", "title": "Overtaking", "text": "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overt...
+  [step 4] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [verifier] PASS
+  [step 6] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"being_overtaken","explanation":"The vessel is in a situation where it is b...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 274.0 T (170 rel, starboard), 3.3 nm, aspect red 12; CPA 0.90 nm in 29.2 min
+  Situation: being_overtaken; own ship: stand_on; risk of collision: yes
+  Recommended: maintain
+  Why: The vessel is in a situation where it is being overtaken, making the own vessel the stand-on vessel. Per Rule 17(a)(i), the stand-on vessel must maintain her course and speed. The close CPA of 0.9 nm requires adherence to this role to avoid collision, as governed by Rule 8.
+  Rule 13 (Overtaking, p. 24): "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ..."
+  Rule 17 (Action by Stand-on Vessel, p. 26): "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ..."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 7 LLM calls, 6 tool calls (0 rejected), 22711 tokens, 62.3 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
+What the real ships did (context, not ground truth): 19-knot ship coming up from astern; passed 1.4 nm, nobody altered (closest observed distance 1.42 nm)

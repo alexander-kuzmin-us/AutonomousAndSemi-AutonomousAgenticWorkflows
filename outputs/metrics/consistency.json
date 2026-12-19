@@ -1,0 +1,8 @@
+{
+ "cases": 10,
+ "identical_decisions": 9,
+ "identical_pct": 90.0,
+ "differing_ids": [
+  "HO3"
+ ]
+}

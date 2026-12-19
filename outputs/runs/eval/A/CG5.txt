@@ -1,0 +1,31 @@
+=== CG5 (crossing_give_way) 
+OOW > We're steering 045 at 12 knots. Radar has a vessel bearing 145 true, 4.5 miles, ARPA gives her course 009 at 16 knots. AIS: power-driven, under way using engine. In sight, red sidelight visible, clear weather. Open sea, no other traffic.
+  [input] validated report: {"own_heading": 45.0, "own_speed": 12.0, "target_bearing": 145.0, "bearing_reference": "true", "target_range_nm": 4.5, "target_course": 9.0, "target_speed": 16.0, "course_speed_source": "arpa", "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "red sidelight visible", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":45,"own_speed":12,"target_bearing":145,"target_course":9,"target_range_nm":4.5,"target_speed":16}) -> {"target_bearing_true": 145.0, "target_relative_bearing": 100.0, "target_side": "starboard", "range_nm": 4.5, "own_relative_bearing_from_target": 316.0, "aspect": "red 44", "course_difference": 36.0, "cpa_nm": 0.33, "...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "give_way", "governing_rules": ["15", "16", "8"], "allowed_actions": ["starboard", "reduce_speed", "stop"], "stand_on_stage": null, "doubt": false,...
+  [step 3] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 4] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 6] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 95.0, "new_speed": 12.0, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 0.45, "tcpa_min": 13.91, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [verifier] REJECT: The manoeuvre gives CPA 0.45 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction.
+  [step 7] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"crossing","explanation":"The vessel is in a crossing situation with a high r...) -> {"status": "REJECTED", "reasons": ["The manoeuvre gives CPA 0.45 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."], "instruction": "Fix these with the tools and call submit_advisor...
+  [step 8] simulate_manoeuvre({"alter_course_deg":60}) -> {"new_course": 105.0, "new_speed": 12.0, "course_change_deg": 60.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 0.73, "tcpa_min": 12.7, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [step 9] simulate_manoeuvre({"alter_course_deg":60,"new_speed_kn":8}) -> {"new_course": 105.0, "new_speed": 8.0, "course_change_deg": 60.0, "turn_direction": "starboard", "speed_change_kn": -4.0, "cpa_nm": 1.44, "tcpa_min": 13.73, "passes_ahead_of_target": false, "target_passes_on": "port"...
+  [verifier] PASS
+  [step 10] submit_advisory({"alter_course_deg":60,"confidence":"high","encounter_type":"crossing","explanation":"The vessel is in a crossing situation with a high r...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 145.0 T (100 rel, starboard), 4.5 nm, aspect red 44; CPA 0.33 nm in 28.5 min
+  Situation: crossing; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 60 deg, speed 8.0 kn
+  Verified by simulation: new CPA 1.44 nm, target passes on own port side, readily apparent: True
+  Why: The vessel is in a crossing situation with a high risk of collision (CPA 0.33 nm). As the vessel with the other on its starboard side, the role is give-way. Rule 15 requires avoiding crossing ahead, and Rule 16 mandates taking early and substantial action. Therefore, a substantial alteration of course to starboard combined with a speed reduction is recommended to ensure a safe passing distance.
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 11 LLM calls, 10 tool calls (0 rejected), 39041 tokens, 67.1 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

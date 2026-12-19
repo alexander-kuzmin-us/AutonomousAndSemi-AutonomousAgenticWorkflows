@@ -1,0 +1,82 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 45,
+  "confidence": "high",
+  "encounter_type": "head_on",
+  "explanation": "The computed CPA is 0.68 nm, indicating a high risk of collision. As a head-on encounter, Rules 14 and 8 require both vessels to alter course to starboard. We recommend altering course 45 degrees to starboard to ensure a safe passing distance. This advice uses the ARPA data, noting the conflict with the AIS course.",
+  "new_speed_kn": null,
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "14",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 45,
+  "confidence": "high",
+  "encounter_type": "head_on",
+  "explanation": "The computed CPA is 0.68 nm, indicating a high risk of collision. As a head-on encounter, Rules 14 and 8 require both vessels to alter course to starboard. We recommend altering course 45 degrees to starboard to ensure a safe passing distance. This advice uses the ARPA data, noting the conflict with the AIS course.",
+  "new_speed_kn": null,
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "14",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [
+   "AIS course 243 and ARPA course 186 differ by 57 deg. ARPA is used for the geometry; check with visual compass bearings."
+  ],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "14",
+  "8"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "governing_rules": [
+   "14",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.68 nm under 1.0 nm"
+  ]
+ },
+ "llm_calls": 7,
+ "tool_calls": 6,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 6,
+ "tokens": 23665,
+ "seconds": 57.0,
+ "first_output_seconds": 57.0,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 010.0 T (4 rel, starboard), 9.7 nm, aspect green 4; CPA 0.68 nm in 21.1 min\n  Situation: head_on; own ship: both_give_way; risk of collision: yes\n  Recommended: starboard by 45 deg\n  Verified by simulation: new CPA 3.50 nm, target passes on own port side, readily apparent: True\n  Why: The computed CPA is 0.68 nm, indicating a high risk of collision. As a head-on encounter, Rules 14 and 8 require both vessels to alter course to starboard. We recommend altering course 45 degrees to starboard to ensure a safe passing distance. This advice uses the ARPA data, noting the conflict with the AIS course.\n  Rule 14 (Head-on Situation, p. 24): \"(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starb...\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  SOURCE CONFLICT: AIS course 243 and ARPA course 186 differ by 57 deg. ARPA is used for the geometry; check with visual compass bearings.\n  Confidence: medium (capped: assumptions or conflicts present); ESCALATE: check with the master\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

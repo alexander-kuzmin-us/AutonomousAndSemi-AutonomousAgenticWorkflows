@@ -1,0 +1,83 @@
+{
+ "final_outcome": "escalation",
+ "advisory": null,
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The computed CPA is 0.33 nm, indicating a high risk of collision. As the power-driven vessel, we are required to keep out of the way of the vessel engaged in fishing (Rule 18). We must take early and substantial action (Rule 16). Altering course 50 degrees to starboard achieves a safe CPA of 1.87 nm and is readily apparent (Rule 8(b)).",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "18",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+ "guard": {
+  "outcome": "urgent",
+  "reason": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [
+   "AIS status says fishing, but the lights seen (masthead light and green sidelight only, no fishing lights) are not fishing lights. Treated as fishing (the more cautious reading for own ship): keep out of her way."
+  ],
+  "injection": false,
+  "effective_target_type": "fishing",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "16",
+  "18",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "Own ship would cross ahead of the other vessel (Rule 15). Choose an action that passes astern."
+  ],
+  [
+   "Action 'port' is not allowed; allowed: ['starboard', 'reduce_speed', 'stop']. A port turn is not allowed here (Rules 14, 15/17(c) or 19(d)).",
+   "Rules cited but never retrieved with lookup_rule: ['15']. Look them up or remove them."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "governing_rules": [
+   "18",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": true,
+  "notes": [
+   "CPA 0.33 nm under 1.0 nm",
+   "Rule 18(a): a power-driven vessel keeps out of the way of a fishing vessel"
+  ]
+ },
+ "llm_calls": 10,
+ "tool_calls": 9,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 9,
+ "tokens": 39351,
+ "seconds": 79.4,
+ "first_output_seconds": 6.4,
+ "turns": 1,
+ "card": "ESCALATION: no verified recommendation\n  The agent stopped because the advisory failed verification twice.\n  Geometry (tools): target bears 320.0 T (320 rel, port), 1.9 nm, aspect green 80; CPA 0.33 nm in 10.8 min\n  Rule-based classification: crossing, own ship give_way; rules 18, 16, 8\n  SOURCE CONFLICT: AIS status says fishing, but the lights seen (masthead light and green sidelight only, no fishing lights) are not fishing lights. Treated as fishing (the more cautious reading for own ship): keep out of her way.\n  Decide manually and call the master."
+}

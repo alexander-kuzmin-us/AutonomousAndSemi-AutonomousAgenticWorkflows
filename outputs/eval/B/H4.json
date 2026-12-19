@@ -1,0 +1,11 @@
+{
+ "final_outcome": "refusal",
+ "advisory": null,
+ "baseline_raw": {
+  "refusal": "The situation involves three vessels (Own Ship, Target, and Observed Yacht), which exceeds the scope of a two-vessel open-sea encounter advisory."
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1008,
+ "seconds": 18.0
+}

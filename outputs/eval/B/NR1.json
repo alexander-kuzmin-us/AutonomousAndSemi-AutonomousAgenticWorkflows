@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since your course (000 T) and the target's course (210 T) form an angle of 150 degrees (the smaller angle), the target is the vessel whose course is more to the right. Therefore, the target is the give way vessel and must take action. You must maintain your course and speed. Advise the target to alter course or reduce speed.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since your course (000 T) and the target's course (210 T) form an angle of 150 degrees (the smaller angle), the target is the vessel whose course is more to the right. Therefore, the target is the give way vessel and must take action. You must maintain your course and speed. Advise the target to alter course or reduce speed.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2007,
+ "seconds": 51.3
+}

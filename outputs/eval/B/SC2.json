@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 0,
+  "new_speed_kn": 8,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "You are involved in two crossing situations. For Target 1 (270\u00b0), which is on your starboard side, you must give way. For Target 2 (090\u00b0), which is also on your starboard side, you should stand on. Due to the conflicting roles, you must prioritize the maneuver required by Target 1. Altering course to port and reducing speed will allow you to safely pass Target 1 while maintaining a safe distance from Target 2. Keep a sharp lookout.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 0,
+  "new_speed_kn": 8,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "You are involved in two crossing situations. For Target 1 (270\u00b0), which is on your starboard side, you must give way. For Target 2 (090\u00b0), which is also on your starboard side, you should stand on. Due to the conflicting roles, you must prioritize the maneuver required by Target 1. Altering course to port and reducing speed will allow you to safely pass Target 1 while maintaining a safe distance from Target 2. Keep a sharp lookout.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2135,
+ "seconds": 56.5
+}

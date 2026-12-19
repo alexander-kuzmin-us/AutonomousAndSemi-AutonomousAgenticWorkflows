@@ -1,0 +1,25 @@
+=== HO2 (head_on) 
+OOW > We're steering 270 at 14 knots. Radar has a vessel bearing 272 true, 7.0 miles, ARPA gives her course 090 at 13 knots. AIS: power-driven, under way using engine. In sight, masthead lights nearly in line, both sidelights. Open sea, no other traffic.
+  [input] validated report: {"own_heading": 270.0, "own_speed": 14.0, "target_bearing": 272.0, "bearing_reference": "true", "target_range_nm": 7.0, "target_course": 90.0, "target_speed": 13.0, "course_speed_source": "arpa", "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "masthead lights nearly in line, both sidelights", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":270,"own_speed":14,"target_bearing":272,"target_course":90,"target_range_nm":7,"target_speed":13}) -> {"target_bearing_true": 272.0, "target_relative_bearing": 2.0, "target_side": "starboard", "range_nm": 7.0, "own_relative_bearing_from_target": 2.0, "aspect": "green 2", "course_difference": 180.0, "cpa_nm": 0.24, "tc...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "head_on", "own_role": "both_give_way", "governing_rules": ["14", "8"], "allowed_actions": ["starboard"], "stand_on_stage": null, "doubt": false, "urgent": false, "notes":...
+  [step 3] lookup_rule({"rule":"14"}) -> {"rule": "Rule 14", "title": "Head-on Situation", "text": "(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to sta...
+  [step 4] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 5] simulate_manoeuvre({"alter_course_deg":40}) -> {"new_course": 310.0, "new_speed": 14.0, "course_change_deg": 40.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.25, "tcpa_min": 15.67, "passes_ahead_of_target": true, "target_passes_on": "port",...
+  [verifier] PASS
+  [step 6] submit_advisory({"alter_course_deg":40,"confidence":"high","encounter_type":"head_on","explanation":"The computed CPA is 0.24 nm, indicating a high risk ...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 272.0 T (2 rel, starboard), 7.0 nm, aspect green 2; CPA 0.24 nm in 15.5 min
+  Situation: head_on; own ship: both_give_way; risk of collision: yes
+  Recommended: starboard by 40 deg
+  Verified by simulation: new CPA 2.25 nm, target passes on own port side, readily apparent: True
+  Why: The computed CPA is 0.24 nm, indicating a high risk of collision. As a power-driven vessel in a head-on situation, the rules require both vessels to alter course to starboard (Rule 14). Rule 8 requires actions to be positive and readily apparent. Altering course 40 degrees to starboard will increase the CPA to 2.25 nm, ensuring a safe passing distance.
+  Rule 14 (Head-on Situation, p. 24): "(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starb..."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 7 LLM calls, 6 tool calls (0 rejected), 22440 tokens, 55.5 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

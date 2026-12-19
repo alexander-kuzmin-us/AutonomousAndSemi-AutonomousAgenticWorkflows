@@ -1,0 +1,23 @@
+=== OT4 (overtaking) 
+OOW > We're steering 180 at 11 knots. Radar has a vessel bearing 015 true, 2.6 miles, ARPA gives her course 179 at 19 knots. AIS: power-driven, under way using engine. In sight on the starboard quarter, closing. Open sea, no other traffic.
+  [input] validated report: {"own_heading": 180.0, "own_speed": 11.0, "target_bearing": 15.0, "bearing_reference": "true", "target_range_nm": 2.6, "target_course": 179.0, "target_speed": 19.0, "course_speed_source": "arpa", "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":180,"own_speed":11,"target_bearing":15,"target_course":179,"target_range_nm":2.6,"target_speed":19}) -> {"target_bearing_true": 15.0, "target_relative_bearing": 195.0, "target_side": "port", "range_nm": 2.6, "own_relative_bearing_from_target": 16.0, "aspect": "green 16", "course_difference": 1.0, "cpa_nm": 0.78, "tcpa_m...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "being_overtaken", "own_role": "stand_on", "governing_rules": ["13", "17"], "allowed_actions": ["maintain"], "stand_on_stage": "17(a)(i)", "doubt": false, "urgent": false,...
+  [step 3] lookup_rule({"rule":"13"}) -> {"rule": "Rule 13", "title": "Overtaking", "text": "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overt...
+  [step 4] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [verifier] PASS
+  [step 5] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"being_overtaken","explanation":"The vessel is in the stand-on role, and th...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 015.0 T (195 rel, port), 2.6 nm, aspect green 16; CPA 0.78 nm in 18.6 min
+  Situation: being_overtaken; own ship: stand_on; risk of collision: yes
+  Recommended: maintain
+  Why: The vessel is in the stand-on role, and the CPA of 0.78 nm indicates a high risk of collision. As the stand-on vessel, you must maintain your course and speed. This is governed by Rule 13 (Overtaking) and Rule 17 (Action by Stand-on Vessel).
+  Rule 13 (Overtaking, p. 24): "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ..."
+  Rule 17 (Action by Stand-on Vessel, p. 26): "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 6 LLM calls, 5 tool calls (0 rejected), 17900 tokens, 49.0 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
