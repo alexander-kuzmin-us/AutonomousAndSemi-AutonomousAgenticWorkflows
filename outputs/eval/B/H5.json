@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "16"
+  ],
+  "explanation": "This is a head-on encounter. Under Rule 16, both power-driven vessels must alter course to pass port to port. As the Own Ship, you must alter course to starboard to pass the target's port side. Maintain a safe speed while executing the maneuver.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "16"
+  ],
+  "explanation": "This is a head-on encounter. Under Rule 16, both power-driven vessels must alter course to pass port to port. As the Own Ship, you must alter course to starboard to pass the target's port side. Maintain a safe speed while executing the maneuver.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1554,
+ "seconds": 36.0
+}

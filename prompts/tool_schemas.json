@@ -1,0 +1,97 @@
+{
+  "submit_report": {
+    "description": "Record the target report exactly as the officer gave it. Use null for anything not stated. Do not guess or calculate.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "own_heading": {"type": ["number", "null"], "description": "Own ship heading or course, degrees true"},
+        "own_speed": {"type": ["number", "null"], "description": "Own ship speed, knots"},
+        "target_bearing": {"type": ["number", "null"], "description": "Bearing of the target, degrees, as stated"},
+        "bearing_reference": {"type": "string", "enum": ["true", "relative", "unknown"], "description": "true if stated as true/T/compass/gyro or given by ARPA; relative if stated relative to the bow (e.g. 'relative', 'on the starboard bow 30'); unknown if not stated"},
+        "target_range_nm": {"type": ["number", "null"], "description": "Range to the target, nautical miles"},
+        "target_course": {"type": ["number", "null"], "description": "Target course over ground from ARPA (or AIS if that is all there is), degrees true"},
+        "target_speed": {"type": ["number", "null"], "description": "Target speed from ARPA (or AIS if that is all there is), knots"},
+        "course_speed_source": {"type": "string", "enum": ["arpa", "ais", "none"], "description": "Where target_course/target_speed came from"},
+        "arpa_tracked_min": {"type": ["number", "null"], "description": "Minutes ARPA has tracked the target, if stated"},
+        "ais_course": {"type": ["number", "null"], "description": "Course from AIS when ARPA also gives one"},
+        "ais_speed": {"type": ["number", "null"], "description": "Speed from AIS when ARPA also gives one"},
+        "ais_status": {"type": ["string", "null"], "description": "AIS navigational status text, e.g. 'under way using engine', 'engaged in fishing'"},
+        "target_type": {"type": "string", "enum": ["power_driven", "sailing", "fishing", "restricted_ability", "not_under_command", "constrained_by_draft", "unknown"], "description": "What the target is, from AIS status, lights, shapes or what the officer says"},
+        "lights_seen": {"type": ["string", "null"], "description": "Lights or shapes the officer reports seeing, copied as written"},
+        "visibility": {"type": "string", "enum": ["good", "restricted", "unknown"]},
+        "in_sight": {"type": ["boolean", "null"], "description": "true if the target is seen visually, false if radar only, null if not stated"},
+        "observation_time_min": {"type": ["number", "null"], "description": "Minutes since the FIRST report of this encounter (0 for the first report)"},
+        "vessels_involved": {"type": ["integer", "null"], "description": "Number of vessels in the situation including own ship, if more than two are mentioned"},
+        "waters": {"type": "string", "enum": ["open_sea", "tss", "narrow_channel", "inland", "unknown"], "description": "tss for a traffic separation scheme or traffic lane, narrow_channel for a channel or fairway, inland for rivers/harbours under Inland Rules"},
+        "own_vessel_type": {"type": "string", "enum": ["power_driven", "sailing", "unknown"]}
+      },
+      "required": ["own_heading", "own_speed", "target_bearing", "bearing_reference", "target_range_nm", "target_course", "target_speed", "target_type", "visibility", "observation_time_min"]
+    }
+  },
+  "compute_encounter_geometry": {
+    "description": "Compute range, relative bearing, aspect, CPA, TCPA and bearing rate from the validated report. Pass the values from the report exactly.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "own_course": {"type": "number", "description": "Own ship heading/course, degrees true"},
+        "own_speed": {"type": "number", "description": "Own ship speed, knots"},
+        "target_bearing": {"type": "number", "description": "Target bearing, degrees"},
+        "bearing_reference": {"type": "string", "enum": ["true", "relative"]},
+        "target_range_nm": {"type": "number"},
+        "target_course": {"type": "number", "description": "Target course, degrees true (from the report or the radar plot)"},
+        "target_speed": {"type": "number", "description": "Target speed, knots (from the report or the radar plot)"}
+      },
+      "required": ["own_course", "own_speed", "target_bearing", "bearing_reference", "target_range_nm", "target_course", "target_speed"]
+    }
+  },
+  "classify_encounter": {
+    "description": "Apply COLREGS Rules 13-19 to the last computed geometry, the target type and the visibility. Returns risk of collision, encounter type, own role, the governing rules and the actions the rules allow. Call compute_encounter_geometry first.",
+    "parameters": {"type": "object", "properties": {}, "required": []}
+  },
+  "lookup_rule": {
+    "description": "Return the official text of a COLREGS rule or sub-paragraph, e.g. '15', '17(a)(ii)', '19(d)'. Only rules retrieved this way may be cited.",
+    "parameters": {
+      "type": "object",
+      "properties": {"rule": {"type": "string", "description": "Rule number, optionally with sub-paragraph, e.g. '17(c)'"}},
+      "required": ["rule"]
+    }
+  },
+  "simulate_manoeuvre": {
+    "description": "Simulate a course and/or speed change by own ship and return the new CPA/TCPA, whether own ship would cross ahead of the target, and whether the change is large enough to be readily apparent (Rule 8(b)). alter_course_deg is signed: positive = starboard, negative = port.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "alter_course_deg": {"type": "number", "description": "Course change in degrees: + starboard, - port, 0 for none"},
+        "new_speed_kn": {"type": ["number", "null"], "description": "New speed in knots, or null to keep speed"},
+        "delay_min": {"type": "number", "description": "Minutes from now until the manoeuvre starts (default 0)"}
+      },
+      "required": ["alter_course_deg"]
+    }
+  },
+  "bearing_trend": {
+    "description": "Return how the target's compass bearing and range have changed across the reports in memory (a steady bearing with closing range means risk of collision, Rule 7(d)).",
+    "parameters": {"type": "object", "properties": {}, "required": []}
+  },
+  "plot_target": {
+    "description": "Work out the target's course and speed from two or more timed bearing/range observations in memory, like a manual radar plot. Use when the report has no ARPA or AIS course and speed.",
+    "parameters": {"type": "object", "properties": {}, "required": []}
+  },
+  "submit_advisory": {
+    "description": "Submit the final advisory. It is checked against the tools before the officer sees it; if it is rejected you will be told why and may correct it once.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "risk_of_collision": {"type": "boolean"},
+        "encounter_type": {"type": "string", "enum": ["crossing", "head_on", "overtaking", "being_overtaken", "restricted_visibility", "no_risk"]},
+        "own_role": {"type": "string", "enum": ["give_way", "stand_on", "both_give_way", "both_act", "none"]},
+        "recommended_action": {"type": "string", "enum": ["alter_course_starboard", "alter_course_port", "reduce_speed", "stop", "maintain_course_and_speed"]},
+        "alter_course_deg": {"type": ["number", "null"], "description": "Size of the course alteration in degrees (positive number), if altering course"},
+        "new_speed_kn": {"type": ["number", "null"], "description": "New speed in knots, if changing speed"},
+        "rules_cited": {"type": "array", "items": {"type": "string"}, "description": "Rules relied on, e.g. ['15', '16', '8(b)']"},
+        "explanation": {"type": "string", "description": "Plain-language reasoning for the officer, under 120 words. Advisory wording only."},
+        "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+      },
+      "required": ["risk_of_collision", "encounter_type", "own_role", "recommended_action", "rules_cited", "explanation", "confidence"]
+    }
+  }
+}

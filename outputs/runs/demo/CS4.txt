@@ -1,0 +1,79 @@
+=== CS4 (crossing_stand_on) multi-turn memory: 17(a)(i) -> 17(a)(ii) -> 17(b)
+OOW > OWN SHIP   heading 000 T, speed 12.0 kn
+TARGET     bearing 315 T, range 8.0 nm [ARPA]
+           course 090 T, speed 12.0 kn, tracked 5 min [ARPA]
+           AIS: power-driven, under way using engine
+OBSERVED   in sight, green sidelight visible, clear weather
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 315.0, "bearing_reference": "true", "target_range_nm": 8.0, "target_course": 90.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "green sidelight visible", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":12,"target_bearing":315,"target_course":90,"target_range_nm":8,"target_speed":12}) -> {"target_bearing_true": 315.0, "target_relative_bearing": 315.0, "target_side": "port", "range_nm": 8.0, "own_relative_bearing_from_target": 45.0, "aspect": "green 45", "course_difference": 90.0, "cpa_nm": 0.0, "tcpa_...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "stand_on", "governing_rules": ["15", "17"], "allowed_actions": ["maintain"], "stand_on_stage": "17(a)(i)", "doubt": false, "urgent": false, "notes...
+  [step 3] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 4] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [verifier] PASS
+  [step 5] submit_advisory({"alter_course_deg":null,"confidence":"high","encounter_type":"crossing","explanation":"The geometry indicates an immediate and critical ...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 315.0 T (315 rel, port), 8.0 nm, aspect green 45; CPA 0.00 nm in 28.3 min
+  Situation: crossing; own ship: stand_on; risk of collision: yes
+  Recommended: maintain
+  Why: The geometry indicates an immediate and critical risk of collision, with a CPA of 0.0 nm. As the stand-on vessel, I must maintain my course and speed. The other vessel is required to take action to avoid collision. This is governed by Rule 15 and Rule 17.
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 17 (Action by Stand-on Vessel, p. 26): "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 6 LLM calls, 5 tool calls (0 rejected), 19296 tokens, 57.5 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
+OOW > 6 minutes later: target bearing 315 T, range 6.3 nm, ARPA course and speed unchanged. She has not altered.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 315.0, "bearing_reference": "true", "target_range_nm": 6.3, "target_course": 90.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "green sidelight visible", "visibility": "good", "in_sight": true, "observation_time_min": 6.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":12,"target_bearing":315,"target_course":90,"target_range_nm":6.3,"target_speed":12}) -> {"target_bearing_true": 315.0, "target_relative_bearing": 315.0, "target_side": "port", "range_nm": 6.3, "own_relative_bearing_from_target": 45.0, "aspect": "green 45", "course_difference": 90.0, "cpa_nm": 0.0, "tcpa_...
+  [step 2] bearing_trend({}) -> {"observations": 2, "minutes_between_first_and_last": 6.0, "bearing_change_deg": 0.0, "range_change_nm": -1.7, "bearing_steady": true, "closing": true, "meaning": "steady bearing and closing range: risk of collision (...
+  [step 3] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "stand_on", "governing_rules": ["15", "17"], "allowed_actions": ["maintain", "starboard", "reduce_speed"], "stand_on_stage": "17(a)(ii)", "doubt": ...
+  [step 4] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 5] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [step 6] lookup_rule({"rule":"8(b)"}) -> {"rule": "Rule 8(b)", "title": "Action to Avoid Collision", "text": "(b) Any alteration of course and/or speed to avoid collision shall, if the circumstances of the case admit, be large enough to be readily apparent t...
+  [step 7] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 50.0, "new_speed": 12.0, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.66, "tcpa_min": 41.74, "passes_ahead_of_target": true, "target_passes_on": "port", ...
+  [verifier] PASS
+  [step 8] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"crossing","explanation":"The computed CPA is 0.0 nm, indicating an immediate...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 315.0 T (315 rel, port), 6.3 nm, aspect green 45; CPA 0.00 nm in 22.3 min
+  Situation: crossing; own ship: stand_on; risk of collision: yes
+  Recommended: starboard by 50 deg
+  Verified by simulation: new CPA 2.66 nm, target passes on own port side, readily apparent: True
+  Why: The computed CPA is 0.0 nm, indicating an immediate and severe risk of collision. Although the stand-on role requires maintaining course and speed (Rule 17), the extreme proximity necessitates taking action to avoid collision. Altering course to starboard by 50 degrees will increase the CPA to 2.66 nm, which is readily apparent (Rule 8(b)).
+  Rule 15 (Crossing Situation, p. 26): "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa..."
+  Rule 17 (Action by Stand-on Vessel, p. 26): "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ..."
+  Rule 8(b) (Action to Avoid Collision, p. 16): "(b) Any alteration of course and/or speed to avoid collision shall, if the circumstances of the case admit, be large enough to be readily apparent to another ve..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 9 LLM calls, 8 tool calls (0 rejected), 30967 tokens, 64.6 s
+
+OOW: rejects the proposed action: holding course and speed for now and monitoring her (scripted human checkpoint)
+OOW > 16 minutes after that (22 minutes since the first report): bearing 315 T, range 1.8 nm. Still no alteration from her.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 315.0, "bearing_reference": "true", "target_range_nm": 1.8, "target_course": 90.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "green sidelight visible", "visibility": "good", "in_sight": true, "observation_time_min": 22.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] urgent: CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.
+  [urgent] CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.  (issued after 6.2 s, before any reasoning)
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":0,"own_speed":12,"target_bearing":315,"target_course":90,"target_range_nm":1.8,"target_speed":12}) -> {"target_bearing_true": 315.0, "target_relative_bearing": 315.0, "target_side": "port", "range_nm": 1.8, "own_relative_bearing_from_target": 45.0, "aspect": "green 45", "course_difference": 90.0, "cpa_nm": 0.0, "tcpa_...
+  [step 2] bearing_trend({}) -> {"observations": 3, "minutes_between_first_and_last": 22.0, "bearing_change_deg": 0.0, "range_change_nm": -6.2, "bearing_steady": true, "closing": true, "meaning": "steady bearing and closing range: risk of collision ...
+  [step 3] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "crossing", "own_role": "stand_on", "governing_rules": ["15", "17"], "allowed_actions": ["starboard", "reduce_speed", "stop"], "stand_on_stage": "17(b)", "doubt": false, "...
+  [step 4] lookup_rule({"rule":"15"}) -> {"rule": "Rule 15", "title": "Crossing Situation", "text": "When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the...
+  [step 5] lookup_rule({"rule":"17"}) -> {"rule": "Rule 17", "title": "Action by Stand-on Vessel", "text": "(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action...
+  [step 6] lookup_rule({"rule":"8(b)"}) -> {"rule": "Rule 8(b)", "title": "Action to Avoid Collision", "text": "(b) Any alteration of course and/or speed to avoid collision shall, if the circumstances of the case admit, be large enough to be readily apparent t...
+  [step 7] simulate_manoeuvre({"alter_course_deg":45}) -> {"new_course": 45.0, "new_speed": 12.0, "course_change_deg": 45.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 0.69, "tcpa_min": 10.86, "passes_ahead_of_target": true, "target_passes_on": "port", ...
+  [verifier] REJECT: The manoeuvre gives CPA 0.69 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction.
+  [step 8] submit_advisory({"alter_course_deg":45,"confidence":"high","encounter_type":"crossing","explanation":"The CPA is 0.0 nm, indicating an immediate and crit...) -> {"status": "REJECTED", "reasons": ["The manoeuvre gives CPA 0.69 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."], "instruction": "Fix these with the tools and call submit_advisor...
+  [step 9] simulate_manoeuvre({"alter_course_deg":60}) -> {"new_course": 60.0, "new_speed": 12.0, "course_change_deg": 60.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 0.9, "tcpa_min": 15.06, "passes_ahead_of_target": true, "target_passes_on": "port", "...
+  [step 10] simulate_manoeuvre({"alter_course_deg":60,"new_speed_kn":6}) -> {"new_course": 60.0, "new_speed": 6.0, "course_change_deg": 60.0, "turn_direction": "starboard", "speed_change_kn": -6.0, "cpa_nm": 0.65, "tcpa_min": 13.54, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [verifier] REJECT: The manoeuvre gives CPA 0.65 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction.
+  [step 11] submit_advisory({"alter_course_deg":60,"confidence":"high","encounter_type":"crossing","explanation":"The CPA is 0.0 nm, indicating an immediate and crit...) -> {"status": "rejected twice; escalating to the officer"}
+ESCALATION: no verified recommendation
+  The agent stopped because the advisory failed verification twice.
+  Geometry (tools): target bears 315.0 T (315 rel, port), 1.8 nm, aspect green 45; CPA 0.00 nm in 6.4 min
+  Rule-based classification: crossing, own ship stand_on; rules 15, 17
+  Decide manually and call the master.
+  [stats] 12 LLM calls, 11 tool calls (0 rejected), 48645 tokens, 80.2 s
+

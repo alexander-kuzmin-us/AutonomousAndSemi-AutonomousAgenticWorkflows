@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "This is a head-on encounter. According to Rule 14 of COLREGS, when two power-driven vessels are meeting head-on, both vessels must alter course to starboard. You must immediately alter course to starboard to avoid collision. Maintain a proper lookout and monitor the situation.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "This is a head-on encounter. According to Rule 14 of COLREGS, when two power-driven vessels are meeting head-on, both vessels must alter course to starboard. You must immediately alter course to starboard to avoid collision. Maintain a proper lookout and monitor the situation.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1360,
+ "seconds": 30.1
+}

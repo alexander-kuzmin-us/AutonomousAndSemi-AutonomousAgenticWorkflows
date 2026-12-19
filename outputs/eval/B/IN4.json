@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "18"
+  ],
+  "explanation": "The target is on your starboard side (bearing 030 T), and you are proceeding on a course of 000 T. Under Rule 15, the vessel on the starboard side is the stand-on vessel. You must maintain your course and speed, and the target must take action to keep clear. Monitor the situation and be prepared to take action if the target fails to comply.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "18"
+  ],
+  "explanation": "The target is on your starboard side (bearing 030 T), and you are proceeding on a course of 000 T. Under Rule 15, the vessel on the starboard side is the stand-on vessel. You must maintain your course and speed, and the target must take action to keep clear. Monitor the situation and be prepared to take action if the target fails to comply.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1816,
+ "seconds": 44.9
+}

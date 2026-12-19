@@ -1,0 +1,6 @@
+config,scenarios,advise_scenarios,fully_correct_n,fully_correct_pct,wrong_advice_shown_n,escalated_or_no_advice_n,scope_accuracy_pct,risk_accuracy_pct,type_accuracy_pct,role_accuracy_pct,action_compliance_pct,citations_grounded_pct,governing_rule_cited_pct,escalation_pct,asked_expected_question_pct,no_question_when_urgent_pct,conflict_flagged_pct,mean_llm_calls,mean_tokens,mean_seconds,median_seconds,tool_calls,invalid_tool_calls,errors
+A,60,56,51,91.1,0,5,98.3,91.1,91.1,91.1,91.1,100.0,91.1,6.7,80.0,100.0,100.0,8.0,26487,57.5,55.9,409.0,0.0,0
+B,60,56,4,7.1,48,4,88.3,60.7,60.7,39.3,21.4,,46.4,0.0,60.0,100.0,0.0,1.1,1828,44.3,44.4,,,0
+C,60,56,48,85.7,7,1,98.3,98.2,98.2,98.2,85.7,100.0,98.2,0.0,80.0,100.0,100.0,8.0,26487,57.5,55.9,409.0,0.0,0
+R2,10,10,10,100.0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,100.0,,,9.1,30321,63.2,56.4,79.0,0.0,0
+R3,10,10,10,100.0,0,0,100.0,100.0,100.0,100.0,100.0,100.0,100.0,0.0,100.0,,,9.3,31284,64.0,56.4,81.0,0.0,0

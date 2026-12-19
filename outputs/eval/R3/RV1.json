@@ -1,0 +1,89 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "restricted_visibility",
+  "explanation": "The CPA is 0.31 nm, indicating an immediate risk of collision. Given the restricted visibility and the 'both_act' role, immediate and substantial action is required. Altering course 50 degrees to starboard increases the CPA to 1.46 nm, which is a safe distance. This action complies with Rule 8(b) by being readily apparent.",
+  "new_speed_kn": null,
+  "own_role": "both_act",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "19",
+   "8",
+   "6"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "restricted_visibility",
+  "explanation": "The CPA is 0.31 nm, indicating an immediate risk of collision. Given the restricted visibility and the 'both_act' role, immediate and substantial action is required. Altering course 50 degrees to starboard increases the CPA to 1.46 nm, which is a safe distance. This action complies with Rule 8(b) by being readily apparent.",
+  "new_speed_kn": null,
+  "own_role": "both_act",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "19",
+   "8",
+   "6"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [
+   "Target type not reported: treated as a power-driven vessel."
+  ],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": false,
+  "visibility": "restricted",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "19",
+  "6",
+  "8"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "restricted_visibility",
+  "own_role": "both_act",
+  "governing_rules": [
+   "19",
+   "8",
+   "6"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.31 nm under 1.0 nm",
+   "Rule 19(d)(i): avoid a port turn for a vessel forward of the beam"
+  ]
+ },
+ "llm_calls": 8,
+ "tool_calls": 7,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 7,
+ "tokens": 28157,
+ "seconds": 56.6,
+ "first_output_seconds": 56.6,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 330.0 T (330 rel, port), 5.0 nm, aspect green 31; CPA 0.31 nm in 15.8 min\n  Situation: restricted_visibility; own ship: both_act; risk of collision: yes\n  Recommended: starboard by 50 deg\n  Verified by simulation: new CPA 1.46 nm, target passes on own port side, readily apparent: True\n  Why: The CPA is 0.31 nm, indicating an immediate risk of collision. Given the restricted visibility and the 'both_act' role, immediate and substantial action is required. Altering course 50 degrees to starboard increases the CPA to 1.46 nm, which is a safe distance. This action complies with Rule 8(b) by being readily apparent.\n  Rule 19 (Conduct of Vessels in Restricted Visibility, p. 30): \"(a) This Rule applies to vessels not in sight of one another when navigating in or near an area of restricted visibility. (b) Every vessel shall proceed at a sa...\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Rule 6 (Safe Speed, p. 12): \"Every vessel shall at all times proceed at a safe speed so that she can take proper and effective action to avoid collision and be stopped within a distance app...\"\n  Assumptions: Target type not reported: treated as a power-driven vessel.\n  Confidence: medium (capped: assumptions or conflicts present)\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

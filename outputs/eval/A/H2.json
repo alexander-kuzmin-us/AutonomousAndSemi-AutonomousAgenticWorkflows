@@ -1,0 +1,87 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.2 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear (Rule 16). Rule 18 requires you to keep out of the way of the vessel not under command. Altering course 50 degrees to starboard will increase the CPA to 3.3 nm, which is a safe distance and a readily apparent maneuver (Rule 8(b)).",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "18",
+   "16",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.2 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear (Rule 16). Rule 18 requires you to keep out of the way of the vessel not under command. Altering course 50 degrees to starboard will increase the CPA to 3.3 nm, which is a safe distance and a readily apparent maneuver (Rule 8(b)).",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "18",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "not_under_command",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "16",
+  "18",
+  "8"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "governing_rules": [
+   "18",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.20 nm under 1.0 nm",
+   "Rule 18(a): a power-driven vessel keeps out of the way of a not under command vessel"
+  ]
+ },
+ "llm_calls": 8,
+ "tool_calls": 7,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 7,
+ "tokens": 27682,
+ "seconds": 58.9,
+ "first_output_seconds": 58.9,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 105.0 T (15 rel, starboard), 5.0 nm, aspect red 70; CPA 0.20 nm in 22.1 min\n  Situation: crossing; own ship: give_way; risk of collision: yes\n  Recommended: starboard by 50 deg\n  Verified by simulation: new CPA 3.30 nm, target passes on own port side, readily apparent: True\n  Why: The CPA is 0.2 nm, indicating an immediate risk of collision. As the give-way vessel, you must take early and substantial action to keep well clear (Rule 16). Rule 18 requires you to keep out of the way of the vessel not under command. Altering course 50 degrees to starboard will increase the CPA to 3.3 nm, which is a safe distance and a readily apparent maneuver (Rule 8(b)).\n  Rule 18 (Responsibilities Between Vessels, p. 28): \"Except where Rules 9, 10 and 13 otherwise require: (a) A power-driven vessel underway shall keep out of the way of: (i) a vessel not under command; (ii) a vesse...\"\n  Rule 16 (Action by Give-way Vessel, p. 26): \"Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear....\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "overtaking",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.1,
+  "rules_cited": [
+   "17"
+  ],
+  "explanation": "The target is overtaking your vessel from the starboard side. Under Rule 17, the overtaking vessel (the target) must keep out of the way. You are the stand-on vessel and must maintain your course and speed (000 T, 10.0 kn). Monitor the target closely, as it is responsible for taking action to pass safely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "overtaking",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.1,
+  "rules_cited": [
+   "17"
+  ],
+  "explanation": "The target is overtaking your vessel from the starboard side. Under Rule 17, the overtaking vessel (the target) must keep out of the way. You are the stand-on vessel and must maintain your course and speed (000 T, 10.0 kn). Monitor the target closely, as it is responsible for taking action to pass safely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1737,
+ "seconds": 41.9
+}

@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 300,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a crossing course (000 T vs 090 T). As the faster vessel, you must take the initiative to avoid collision. Altering course to port will ensure you pass safely to the port side of the target's path. Maintain a safe speed while executing the maneuver.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 300,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a crossing course (000 T vs 090 T). As the faster vessel, you must take the initiative to avoid collision. Altering course to port will ensure you pass safely to the port side of the target's path. Maintain a safe speed while executing the maneuver.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1852,
+ "seconds": 45.9
+}

@@ -1,0 +1,87 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 45,
+  "confidence": "high",
+  "encounter_type": "overtaking",
+  "explanation": "The vessel is in an overtaking situation, and the computed CPA is 0.21 nm, indicating an immediate risk of collision. As the give-way vessel, we must take early and substantial action to keep clear, as required by Rule 16. Rule 13(c) mandates assuming overtaking when in doubt. We recommend altering course 45 degrees to starboard to achieve a safe CPA of 2.32 nm.",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "13",
+   "16",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 45,
+  "confidence": "high",
+  "encounter_type": "overtaking",
+  "explanation": "The vessel is in an overtaking situation, and the computed CPA is 0.21 nm, indicating an immediate risk of collision. As the give-way vessel, we must take early and substantial action to keep clear, as required by Rule 16. Rule 13(c) mandates assuming overtaking when in doubt. We recommend altering course 45 degrees to starboard to achieve a safe CPA of 2.32 nm.",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "13",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "13",
+  "16",
+  "8"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "overtaking",
+  "own_role": "give_way",
+  "governing_rules": [
+   "13",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "port",
+   "reduce_speed"
+  ],
+  "stand_on_stage": null,
+  "doubt": true,
+  "urgent": false,
+  "notes": [
+   "CPA 0.21 nm under 1.0 nm",
+   "Rule 13(c): in doubt whether overtaking, so assume overtaking"
+  ]
+ },
+ "llm_calls": 8,
+ "tool_calls": 7,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 7,
+ "tokens": 25275,
+ "seconds": 47.6,
+ "first_output_seconds": 47.6,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 290.0 T (336 rel, port), 2.5 nm, aspect green 110; CPA 0.21 nm in 12.5 min\n  Situation: overtaking; own ship: give_way; risk of collision: yes\n  Recommended: starboard by 45 deg\n  Verified by simulation: new CPA 2.32 nm, target passes on own port side, readily apparent: True\n  Why: The vessel is in an overtaking situation, and the computed CPA is 0.21 nm, indicating an immediate risk of collision. As the give-way vessel, we must take early and substantial action to keep clear, as required by Rule 16. Rule 13(c) mandates assuming overtaking when in doubt. We recommend altering course 45 degrees to starboard to achieve a safe CPA of 2.32 nm.\n  Rule 13 (Overtaking, p. 24): \"(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ...\"\n  Rule 16 (Action by Give-way Vessel, p. 26): \"Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear....\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

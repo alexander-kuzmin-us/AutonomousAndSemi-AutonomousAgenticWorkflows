@@ -1,0 +1,14 @@
+id,situation,agent,pred_cpa,own_real_max_course_change,other_real_max_course_change,observed_min_dist_nm
+AIS01,"head_on, both_give_way",40 deg starboard,0.09,4.6,10.0,0.63
+AIS02,"head_on, both_give_way",45 deg starboard,0.25,0.3,18.6,1.79
+AIS03,"head_on, both_give_way",50 deg starboard,0.87,21.9,23.2,1.85
+AIS04,"head_on, both_give_way",45 deg starboard,0.68,1.0,0.9,0.82
+AIS05,"crossing, give_way",45 deg starboard,0.3,58.0,4.0,2.2
+AIS06,"crossing, give_way",50 deg starboard,0.29,18.6,4.0,1.31
+AIS07,"crossing, give_way",50 deg starboard,0.61,8.0,22.0,0.72
+AIS08,"crossing, stand_on",maintain,0.16,4.8,90.4,3.09
+AIS09,"crossing, stand_on",maintain,0.42,58.3,6.4,0.76
+AIS10,"no_risk, none",maintain,1.02,1.7,81.4,1.0
+AIS11,"overtaking, give_way",50 deg starboard,0.26,6.6,3.0,0.59
+AIS12,"being_overtaken, stand_on",maintain,0.9,0.7,2.4,1.42
+AIS13,"overtaking, give_way",50 deg starboard,0.95,4.8,1.9,0.94

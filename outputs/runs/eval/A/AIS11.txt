@@ -1,0 +1,34 @@
+=== AIS11 (real_ais) overtaking (own overtakes)
+OOW > OWN SHIP   heading 358 T, speed 13.7 kn
+TARGET     bearing 001 T, range 4.2 nm [ARPA]
+           course 359 T, speed 5.0 kn, tracked 5 min [ARPA]
+           AIS: tanker, about 330 m, under way using engine
+OBSERVED   in sight, clear weather (assumed: AIS has no visibility data)
+CONTEXT    open sea, gulf off galveston
+  [input] validated report: {"own_heading": 358.0, "own_speed": 13.7, "target_bearing": 1.0, "bearing_reference": "true", "target_range_nm": 4.2, "target_course": 359.0, "target_speed": 5.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_course": 330.0, "ais_status": "under way using engine", "target_type": "power_driven", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "vessels_involved": 1, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":358,"own_speed":13.7,"target_bearing":1,"target_course":359,"target_range_nm":4.2,"target_speed":5}) -> {"target_bearing_true": 1.0, "target_relative_bearing": 3.0, "target_side": "starboard", "range_nm": 4.2, "own_relative_bearing_from_target": 182.0, "aspect": "red 178", "course_difference": 1.0, "cpa_nm": 0.26, "tcpa...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "overtaking", "own_role": "give_way", "governing_rules": ["13", "16", "8"], "allowed_actions": ["starboard", "port", "reduce_speed"], "stand_on_stage": null, "doubt": fals...
+  [step 3] lookup_rule({"rule":"13"}) -> {"rule": "Rule 13", "title": "Overtaking", "text": "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overt...
+  [step 4] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 6] simulate_manoeuvre({"alter_course_deg":50}) -> {"new_course": 48.0, "new_speed": 13.7, "course_change_deg": 50.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 3.86, "tcpa_min": 8.92, "passes_ahead_of_target": false, "target_passes_on": "port", ...
+  [verifier] PASS
+  [step 7] submit_advisory({"alter_course_deg":50,"confidence":"high","encounter_type":"overtaking","explanation":"The CPA is 0.26 nm, indicating a high risk of col...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 001.0 T (3 rel, starboard), 4.2 nm, aspect red 178; CPA 0.26 nm in 28.9 min
+  Situation: overtaking; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 50 deg
+  Verified by simulation: new CPA 3.86 nm, target passes on own port side, readily apparent: True
+  Why: The CPA is 0.26 nm, indicating a high risk of collision. As the give-way vessel in an overtaking situation, Rule 16 requires taking early and substantial action. To ensure the maneuver is readily apparent (Rule 8(b)), a substantial alteration of course to starboard is recommended.
+  Rule 13 (Overtaking, p. 24): "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  SOURCE CONFLICT: AIS course 330 and ARPA course 359 differ by 29 deg. ARPA is used for the geometry; check with visual compass bearings.
+  Confidence: medium (capped: assumptions or conflicts present); ESCALATE: check with the master
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 8 LLM calls, 7 tool calls (0 rejected), 26950 tokens, 55.0 s
+
+OOW: accepts the proposed action (scripted human checkpoint)
+What the real ships did (context, not ground truth): slower ship dead ahead, same course; passed 0.59 nm with little alteration (closest observed distance 0.59 nm)

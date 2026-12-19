@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 4,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "As you are heading 180 and the motor vessel is approaching from 060 (on your port side), you must keep out of the way. You are the give way vessel. Altering course to starboard will allow you to pass safely. Reduce speed to minimize the risk of collision while maneuvering. Maintain a proper lookout and be prepared to take further action.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 4,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "As you are heading 180 and the motor vessel is approaching from 060 (on your port side), you must keep out of the way. You are the give way vessel. Altering course to starboard will allow you to pass safely. Reduce speed to minimize the risk of collision while maneuvering. Maintain a proper lookout and be prepared to take further action.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1720,
+ "seconds": 43.3
+}

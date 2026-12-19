@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 10.0,
+  "cpa_nm": 0.4,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "You are on a crossing course with the target. To ensure a safe passing distance, you must take action. Altering course slightly to port and reducing speed will allow you to pass the target safely while maintaining separation. The target is moving slowly, but your speed differential requires caution. Maintain a proper lookout and monitor the situation closely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 10.0,
+  "cpa_nm": 0.4,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "You are on a crossing course with the target. To ensure a safe passing distance, you must take action. Altering course slightly to port and reducing speed will allow you to pass the target safely while maintaining separation. The target is moving slowly, but your speed differential requires caution. Maintain a proper lookout and monitor the situation closely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1794,
+ "seconds": 44.1
+}

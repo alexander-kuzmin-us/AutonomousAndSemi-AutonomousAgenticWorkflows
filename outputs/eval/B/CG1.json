@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.0,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The target is on your starboard side (030 T). Under Rule 15, you are the stand-on vessel and must maintain your course and speed. The target is the give-way vessel and must take early and substantial action to keep clear of your path. Monitor the target closely for compliance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.0,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The target is on your starboard side (030 T). Under Rule 15, you are the stand-on vessel and must maintain your course and speed. The target is the give-way vessel and must take early and substantial action to keep clear of your path. Monitor the target closely for compliance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1617,
+ "seconds": 38.3
+}

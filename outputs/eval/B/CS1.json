@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.0,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The vessels are on a crossing path. Since the initial bearing (315 T) and the target's course (088 T) create a crossing angle significantly greater than 45 degrees, neither vessel is required to take immediate action under COLREGS 15 and 16. Maintain your current course and speed while remaining vigilant for any change in the target's course or speed.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 3.0,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The vessels are on a crossing path. Since the initial bearing (315 T) and the target's course (088 T) create a crossing angle significantly greater than 45 degrees, neither vessel is required to take immediate action under COLREGS 15 and 16. Maintain your current course and speed while remaining vigilant for any change in the target's course or speed.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2025,
+ "seconds": 51.8
+}

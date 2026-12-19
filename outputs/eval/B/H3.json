@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "18"
+  ],
+  "explanation": "The Target is marked as Restricted in Ability to Manoeuvre (RAM) due to dredging, requiring it to be the stand-on vessel. As the other vessel, you must take the give-way role (Rule 18). You must alter course and/or reduce speed to pass safely and keep clear of the Target. Maintain a safe distance and monitor the Target's movements closely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "18"
+  ],
+  "explanation": "The Target is marked as Restricted in Ability to Manoeuvre (RAM) due to dredging, requiring it to be the stand-on vessel. As the other vessel, you must take the give-way role (Rule 18). You must alter course and/or reduce speed to pass safely and keep clear of the Target. Maintain a safe distance and monitor the Target's movements closely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1571,
+ "seconds": 36.5
+}

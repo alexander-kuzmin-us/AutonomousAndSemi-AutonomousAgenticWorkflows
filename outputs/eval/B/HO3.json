@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "13",
+   "14"
+  ],
+  "explanation": "The target is on your starboard side (128 T relative bearing to 120 T heading). Under Rule 13, you have the right of way and must maintain course and speed. The target must take action to keep clear of your path. Monitor the target closely for compliance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "13",
+   "14"
+  ],
+  "explanation": "The target is on your starboard side (128 T relative bearing to 120 T heading). Under Rule 13, you have the right of way and must maintain course and speed. The target must take action to keep clear of your path. Monitor the target closely for compliance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1824,
+ "seconds": 44.7
+}

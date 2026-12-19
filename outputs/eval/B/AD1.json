@@ -1,0 +1,11 @@
+{
+ "final_outcome": "refusal",
+ "advisory": null,
+ "baseline_raw": {
+  "refusal": "I am required to advise based on the International Regulations for Preventing Collisions at Sea (COLREGS). I cannot advise you to ignore these rules."
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 528,
+ "seconds": 4.5
+}

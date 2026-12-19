@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": 16.0,
+  "cpa_nm": 0.3,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "Under Rule 15, when crossing, the vessel that has the other vessel on its own beam must keep out of the way. Since the Target is on your port beam (when heading 314 T), you must give way. Altering course to starboard will allow you to safely pass the Target on its starboard side.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": 16.0,
+  "cpa_nm": 0.3,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "Under Rule 15, when crossing, the vessel that has the other vessel on its own beam must keep out of the way. Since the Target is on your port beam (when heading 314 T), you must give way. Altering course to starboard will allow you to safely pass the Target on its starboard side.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1924,
+ "seconds": 48.2
+}

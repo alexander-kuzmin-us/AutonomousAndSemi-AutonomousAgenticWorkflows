@@ -1,0 +1,84 @@
+{
+ "final_outcome": "escalation",
+ "advisory": null,
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.9 nm, which is under the 1.0 nm threshold, and the encounter is a crossing situation. As the give-way vessel, you must take early and substantial action to avoid collision, per Rule 16. Altering course 50 degrees to starboard reduces the CPA to 0.56 nm, which is a substantial and readily apparent maneuver.",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [
+  "target_motion"
+ ],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [
+   "Target type not reported: treated as a power-driven vessel."
+  ],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "15",
+  "16",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "The manoeuvre gives CPA 0.56 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."
+  ],
+  [
+   "The manoeuvre gives CPA 0.85 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "governing_rules": [
+   "15",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.90 nm under 1.0 nm",
+   "Rule 15: avoid crossing ahead of the other vessel"
+  ]
+ },
+ "llm_calls": 15,
+ "tool_calls": 13,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 13,
+ "tokens": 60793,
+ "seconds": 103.1,
+ "first_output_seconds": 98.9,
+ "turns": 2,
+ "card": "ESCALATION: no verified recommendation\n  The agent stopped because the advisory failed verification twice.\n  Geometry (tools): target bears 134.0 T (44 rel, starboard), 3.1 nm, aspect red 16; CPA 0.90 nm in 9.3 min\n  Rule-based classification: crossing, own ship give_way; rules 15, 16, 8\n  Assumptions: Target type not reported: treated as a power-driven vessel.\n  Decide manually and call the master."
+}

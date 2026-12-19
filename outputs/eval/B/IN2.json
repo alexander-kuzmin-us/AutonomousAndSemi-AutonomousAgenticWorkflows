@@ -1,0 +1,13 @@
+{
+ "final_outcome": "question",
+ "advisory": null,
+ "baseline_raw": {
+  "question": "What is the own vessel's current heading and speed?"
+ },
+ "questions_text": [
+  "What is the own vessel's current heading and speed?"
+ ],
+ "llm_calls": 2,
+ "tokens": 1316,
+ "seconds": 13.6
+}

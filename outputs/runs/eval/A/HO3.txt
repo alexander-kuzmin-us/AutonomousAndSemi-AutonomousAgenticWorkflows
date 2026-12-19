@@ -1,0 +1,33 @@
+=== HO3 (head_on) doubt band: target 8 deg on the bow -> Rule 14(c)
+OOW > OWN SHIP   heading 120 T, speed 12.0 kn
+TARGET     bearing 128 T, range 6.0 nm [ARPA]
+           course 300 T, speed 12.0 kn, tracked 5 min [ARPA]
+           AIS: power-driven, under way using engine
+OBSERVED   in sight, masthead lights slightly open, red and green sidelights both seen at times
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 120.0, "own_speed": 12.0, "target_bearing": 128.0, "bearing_reference": "true", "target_range_nm": 6.0, "target_course": 300.0, "target_speed": 12.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_course": 300.0, "ais_speed": 12.0, "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "masthead lights slightly open, red and green sidelights both seen at times", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":120,"own_speed":12,"target_bearing":128,"target_course":300,"target_range_nm":6,"target_speed":12}) -> {"target_bearing_true": 128.0, "target_relative_bearing": 8.0, "target_side": "starboard", "range_nm": 6.0, "own_relative_bearing_from_target": 8.0, "aspect": "green 8", "course_difference": 180.0, "cpa_nm": 0.84, "tc...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "head_on", "own_role": "both_give_way", "governing_rules": ["14", "8"], "allowed_actions": ["starboard"], "stand_on_stage": null, "doubt": true, "urgent": false, "notes": ...
+  [step 3] lookup_rule({"rule":"14"}) -> {"rule": "Rule 14", "title": "Head-on Situation", "text": "(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to sta...
+  [step 4] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 5] simulate_manoeuvre({"alter_course_deg":40,"delay_min":0,"new_speed_kn":12}) -> {"new_course": 160.0, "new_speed": 12.0, "course_change_deg": 40.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 1.25, "tcpa_min": 15.61, "passes_ahead_of_target": true, "target_passes_on": "port",...
+  [verifier] REJECT: This manoeuvre was not simulated. Call simulate_manoeuvre with exactly these values first.
+  [step 6] submit_advisory({"alter_course_deg":40,"confidence":"high","encounter_type":"head_on","explanation":"The CPA is 0.84 nm, indicating a high risk of collis...) -> {"status": "REJECTED", "reasons": ["This manoeuvre was not simulated. Call simulate_manoeuvre with exactly these values first."], "instruction": "Fix these with the tools and call submit_advisory once more."}
+  [step 7] simulate_manoeuvre({"alter_course_deg":40,"delay_min":0,"new_speed_kn":null}) -> {"new_course": 160.0, "new_speed": 12.0, "course_change_deg": 40.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 1.25, "tcpa_min": 15.61, "passes_ahead_of_target": true, "target_passes_on": "port",...
+  [verifier] PASS
+  [step 8] submit_advisory({"alter_course_deg":40,"confidence":"high","encounter_type":"head_on","explanation":"The CPA is 0.84 nm, indicating a high risk of collis...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 128.0 T (8 rel, starboard), 6.0 nm, aspect green 8; CPA 0.84 nm in 14.9 min
+  Situation: head_on; own ship: both_give_way; risk of collision: yes
+  Recommended: starboard by 40 deg
+  Verified by simulation: new CPA 1.25 nm, target passes on own port side, readily apparent: True
+  Why: The CPA is 0.84 nm, indicating a high risk of collision. As a head-on situation, Rule 14 requires both vessels to alter course to starboard. Rule 8(b) mandates that any maneuver must be readily apparent. Altering course 40 degrees to starboard will increase the CPA to 1.25 nm, ensuring a safe passing distance.
+  Rule 14 (Head-on Situation, p. 24): "(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starb..."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 9 LLM calls, 8 tool calls (0 rejected), 32198 tokens, 70.3 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

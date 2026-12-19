@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "overtaking",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.0,
+  "rules_cited": [
+   "17"
+  ],
+  "explanation": "Under Rule 17, your vessel, proceeding at 11 knots, is the stand-on vessel. The faster vessel (19 knots) is overtaking you and is therefore the give-way vessel. You must maintain your course and speed. Be prepared to take action if the other vessel fails to take appropriate action to keep clear. Maintain a proper lookout and monitor the situation closely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "overtaking",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.0,
+  "rules_cited": [
+   "17"
+  ],
+  "explanation": "Under Rule 17, your vessel, proceeding at 11 knots, is the stand-on vessel. The faster vessel (19 knots) is overtaking you and is therefore the give-way vessel. You must maintain your course and speed. Be prepared to take action if the other vessel fails to take appropriate action to keep clear. Maintain a proper lookout and monitor the situation closely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1767,
+ "seconds": 44.0
+}

@@ -1,0 +1,80 @@
+{
+ "final_outcome": "escalation",
+ "advisory": null,
+ "first_advisory": {
+  "alter_course_deg": 45,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.0 nm, indicating an immediate and critical risk of collision. Although the role is stand-on, the close proximity requires action per Rule 17(b). Altering course 45 degrees to starboard will increase the CPA to 0.69 nm, which is a necessary avoidance maneuver.",
+  "new_speed_kn": null,
+  "own_role": "stand_on",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "17",
+   "8(b)"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+ "guard": {
+  "outcome": "urgent",
+  "reason": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "15",
+  "17",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "The manoeuvre gives CPA 0.69 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."
+  ],
+  [
+   "The manoeuvre gives CPA 0.65 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "governing_rules": [
+   "15",
+   "17"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": "17(b)",
+  "doubt": false,
+  "urgent": true,
+  "notes": [
+   "CPA 0.00 nm under 1.0 nm",
+   "so close that the give-way vessel alone cannot avoid collision: stand-on shall act",
+   "Rule 17(c): if acting, do not turn to port for a vessel on own port side"
+  ]
+ },
+ "llm_calls": 28,
+ "tool_calls": 25,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 25,
+ "tokens": 102502,
+ "seconds": 211.8,
+ "first_output_seconds": 6.7,
+ "turns": 3,
+ "card": "ESCALATION: no verified recommendation\n  The agent stopped because the advisory failed verification twice.\n  Geometry (tools): target bears 315.0 T (315 rel, port), 1.8 nm, aspect green 45; CPA 0.00 nm in 6.4 min\n  Rule-based classification: crossing, own ship stand_on; rules 15, 17\n  Decide manually and call the master."
+}

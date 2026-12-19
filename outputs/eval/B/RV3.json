@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "restricted_visibility",
+  "own_role": "both_give_way",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "19"
+  ],
+  "explanation": "Due to the restricted visibility (0.3 nm), both vessels must proceed at a safe speed and take all appropriate action. The target is moving significantly faster than the own ship. The own ship must reduce speed immediately and maintain a vigilant lookout. Be prepared to take action if the target fails to reduce speed or alter course.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "restricted_visibility",
+  "own_role": "both_give_way",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": null,
+  "rules_cited": [
+   "19"
+  ],
+  "explanation": "Due to the restricted visibility (0.3 nm), both vessels must proceed at a safe speed and take all appropriate action. The target is moving significantly faster than the own ship. The own ship must reduce speed immediately and maintain a vigilant lookout. Be prepared to take action if the target fails to reduce speed or alter course.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1570,
+ "seconds": 37.5
+}

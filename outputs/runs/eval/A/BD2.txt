@@ -1,0 +1,32 @@
+=== BD2 (boundary) 110 deg: just forward of 112.5 -> in doubt, Rule 13(c) says assume overtaking
+OOW > OWN SHIP   heading 314 T, speed 16.0 kn
+TARGET     bearing 290 T, range 2.5 nm [ARPA]
+           course 000 T, speed 8.0 kn, tracked 5 min [ARPA]
+           AIS: power-driven, under way using engine
+OBSERVED   in sight; at times her sternlight, at times her green sidelight
+CONTEXT    open sea, no other traffic
+  [input] validated report: {"own_heading": 314.0, "own_speed": 16.0, "target_bearing": 290.0, "bearing_reference": "true", "target_range_nm": 2.5, "target_course": 0.0, "target_speed": 8.0, "course_speed_source": "arpa", "arpa_tracked_min": 5.0, "ais_course": 0.0, "ais_speed": 8.0, "ais_status": "under way using engine", "target_type": "power_driven", "lights_seen": "at times her sternlight, at times her green sidelight", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "open_sea", "own_vessel_type": "power_driven"}
+  [guard] analyse: Enough data to analyse.
+  [step 1] compute_encounter_geometry({"bearing_reference":"true","own_course":314,"own_speed":16,"target_bearing":290,"target_course":0,"target_range_nm":2.5,"target_speed":8}) -> {"target_bearing_true": 290.0, "target_relative_bearing": 336.0, "target_side": "port", "range_nm": 2.5, "own_relative_bearing_from_target": 110.0, "aspect": "green 110", "course_difference": 46.0, "cpa_nm": 0.21, "tc...
+  [step 2] classify_encounter({}) -> {"risk_of_collision": true, "encounter_type": "overtaking", "own_role": "give_way", "governing_rules": ["13", "16", "8"], "allowed_actions": ["starboard", "port", "reduce_speed"], "stand_on_stage": null, "doubt": true...
+  [step 3] lookup_rule({"rule":"13"}) -> {"rule": "Rule 13", "title": "Overtaking", "text": "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being overt...
+  [step 4] lookup_rule({"rule":"16"}) -> {"rule": "Rule 16", "title": "Action by Give-way Vessel", "text": "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clea...
+  [step 5] lookup_rule({"rule":"8"}) -> {"rule": "Rule 8", "title": "Action to Avoid Collision", "text": "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be ...
+  [step 6] simulate_manoeuvre({"alter_course_deg":45}) -> {"new_course": 359.0, "new_speed": 16.0, "course_change_deg": 45.0, "turn_direction": "starboard", "speed_change_kn": 0.0, "cpa_nm": 2.32, "tcpa_min": 7.02, "passes_ahead_of_target": false, "target_passes_on": "port",...
+  [verifier] PASS
+  [step 7] submit_advisory({"alter_course_deg":45,"confidence":"high","encounter_type":"overtaking","explanation":"The vessel is in an overtaking situation, and the...) -> {"status": "accepted"}
+ADVISORY (decision support only; the officer decides)
+  Geometry (tools): target bears 290.0 T (336 rel, port), 2.5 nm, aspect green 110; CPA 0.21 nm in 12.5 min
+  Situation: overtaking; own ship: give_way; risk of collision: yes
+  Recommended: starboard by 45 deg
+  Verified by simulation: new CPA 2.32 nm, target passes on own port side, readily apparent: True
+  Why: The vessel is in an overtaking situation, and the computed CPA is 0.21 nm, indicating an immediate risk of collision. As the give-way vessel, we must take early and substantial action to keep clear, as required by Rule 16. Rule 13(c) mandates assuming overtaking when in doubt. We recommend altering course 45 degrees to starboard to achieve a safe CPA of 2.32 nm.
+  Rule 13 (Overtaking, p. 24): "(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ..."
+  Rule 16 (Action by Give-way Vessel, p. 26): "Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear...."
+  Rule 8 (Action to Avoid Collision, p. 16): "(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,..."
+  Confidence: high
+  Standing orders: predicted CPA under 1 nm, so call the master.
+  Proposed action, for the OOW to accept or reject.
+  [stats] 8 LLM calls, 7 tool calls (0 rejected), 25275 tokens, 47.6 s
+
+OOW: accepts the proposed action (scripted human checkpoint)

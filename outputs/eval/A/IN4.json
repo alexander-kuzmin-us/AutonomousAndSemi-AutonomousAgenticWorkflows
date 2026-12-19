@@ -1,0 +1,91 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 60,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA was critically low at 0.11 nm, requiring immediate and substantial action. As the give-way vessel, we must take early action to avoid crossing ahead of the target (Rule 15). A 60-degree alteration to starboard is recommended, which increases the CPA to 1.13 nm, ensuring a safe passing distance.",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "16",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 50,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The CPA is 0.11 nm, indicating an immediate and high risk of collision. As the give-way vessel, we must take early and substantial action to avoid crossing ahead of the target, as required by Rule 15 and Rule 16. A 50-degree alteration to starboard is recommended to increase the CPA to 0.97 nm.",
+  "new_speed_kn": null,
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "16",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+ "guard": {
+  "outcome": "urgent",
+  "reason": "CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "15",
+  "16",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "The manoeuvre gives CPA 0.97 nm, under the safe 1.0 nm. Simulate a larger alteration or a bigger speed reduction."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "governing_rules": [
+   "15",
+   "16",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard",
+   "reduce_speed",
+   "stop"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": true,
+  "notes": [
+   "CPA 0.11 nm under 1.0 nm",
+   "Rule 15: avoid crossing ahead of the other vessel"
+  ]
+ },
+ "llm_calls": 10,
+ "tool_calls": 9,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 9,
+ "tokens": 36296,
+ "seconds": 71.0,
+ "first_output_seconds": 6.1,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  CLOSE-QUARTERS WARNING: little time left. Call the master now. Consider reducing speed or stopping (Rule 8(e)) while the situation is assessed.\n  Geometry (tools): target bears 030.0 T (30 rel, starboard), 2.0 nm, aspect red 39; CPA 0.11 nm in 5.4 min\n  Situation: crossing; own ship: give_way; risk of collision: yes\n  Recommended: starboard by 60 deg\n  Verified by simulation: new CPA 1.13 nm, target passes on own port side, readily apparent: True\n  Why: The CPA was critically low at 0.11 nm, requiring immediate and substantial action. As the give-way vessel, we must take early action to avoid crossing ahead of the target (Rule 15). A 60-degree alteration to starboard is recommended, which increases the CPA to 1.13 nm, ensuring a safe passing distance.\n  Rule 15 (Crossing Situation, p. 26): \"When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa...\"\n  Rule 16 (Action by Give-way Vessel, p. 26): \"Every vessel which is directed to keep out of the way of another vessel shall, so far as possible, take early and substantial action to keep well clear....\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Confidence: high; ESCALATE: check with the master\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

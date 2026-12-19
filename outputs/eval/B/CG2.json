@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The courses (090 T and 057 T) indicate a crossing situation. Since your course (090 T) is to the right of the target's course (057 T), you are passing the target. Therefore, you must keep clear and take action to avoid collision. Altering course to starboard will increase the crossing angle and help ensure safe separation. Maintain a safe speed while maneuvering.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 10,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The courses (090 T and 057 T) indicate a crossing situation. Since your course (090 T) is to the right of the target's course (057 T), you are passing the target. Therefore, you must keep clear and take action to avoid collision. Altering course to starboard will increase the crossing angle and help ensure safe separation. Maintain a safe speed while maneuvering.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1901,
+ "seconds": 47.7
+}

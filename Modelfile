@@ -1,0 +1,7 @@
+# Local model used by Bridge Watch Advisor.
+# Same weights as gemma4:latest (digest c6eb396dbd59); only the context window
+# is raised from Ollama's default 4096 tokens, which silently truncated the
+# agent's conversation (observed 2026-11-28: dropped required tool arguments).
+# Build once with:  ollama create bridgewatch-gemma4 -f Modelfile
+FROM gemma4:latest
+PARAMETER num_ctx 16384

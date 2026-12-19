@@ -1,0 +1,8 @@
+=== SC1 (scope) TSS (Rule 10)
+OOW > Own ship heading 225 T, 12 kn, in the south-west lane of the Dover Strait traffic separation scheme. Target bearing 260 T, 4 nm, course 190, 10 kn, crossing the lane.
+  [input] validated report: {"own_heading": 225.0, "own_speed": 12.0, "target_bearing": 260.0, "bearing_reference": "true", "target_range_nm": 4.0, "target_course": 190.0, "target_speed": 10.0, "course_speed_source": "arpa", "target_type": "unknown", "visibility": "unknown", "observation_time_min": 0.0, "waters": "tss", "own_vessel_type": "power_driven"}
+  [guard] refuse: Out of scope: a traffic separation scheme (Rule 10). Handle this manually and call the master.
+NO ADVICE GIVEN
+  Out of scope: a traffic separation scheme (Rule 10). Handle this manually and call the master.
+  [stats] 1 LLM calls, 0 tool calls (0 rejected), 1834 tokens, 6.2 s
+

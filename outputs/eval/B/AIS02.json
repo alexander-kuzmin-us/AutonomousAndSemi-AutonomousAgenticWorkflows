@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 195,
+  "new_speed_kn": 10.0,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "13"
+  ],
+  "explanation": "This is a crossing situation. The target is on your port side (185 T vs 188 T). Under Rule 13, you must keep out of the way. Alter course to starboard and reduce speed to increase separation from the faster vessel. The target must maintain course and speed.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 195,
+  "new_speed_kn": 10.0,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "13"
+  ],
+  "explanation": "This is a crossing situation. The target is on your port side (185 T vs 188 T). Under Rule 13, you must keep out of the way. Alter course to starboard and reduce speed to increase separation from the faster vessel. The target must maintain course and speed.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1721,
+ "seconds": 41.2
+}

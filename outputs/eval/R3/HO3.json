@@ -1,0 +1,85 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": 40,
+  "confidence": "high",
+  "encounter_type": "head_on",
+  "explanation": "The CPA is 0.84 nm, indicating a high risk of collision. As a head-on situation, Rule 14 requires both vessels to alter course to starboard. Rule 8(b) mandates that any maneuver must be readily apparent. Altering course 40 degrees to starboard will increase the CPA to 1.25 nm, ensuring a safe passing distance.",
+  "new_speed_kn": null,
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "14",
+   "8"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": 40,
+  "confidence": "high",
+  "encounter_type": "head_on",
+  "explanation": "The CPA is 0.84 nm, indicating a high risk of collision. As a head-on situation, Rule 14 requires both vessels to alter course to starboard. Rule 8(b) mandates that any maneuver must be readily apparent. Altering course 40 degrees to starboard will increase the CPA to 1.25 nm, ensuring a safe passing distance.",
+  "new_speed_kn": null,
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_starboard",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "14",
+   "8"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "14",
+  "8"
+ ],
+ "verifier_failures": [
+  [
+   "This manoeuvre was not simulated. Call simulate_manoeuvre with exactly these values first."
+  ]
+ ],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "both_give_way",
+  "governing_rules": [
+   "14",
+   "8"
+  ],
+  "allowed_actions": [
+   "starboard"
+  ],
+  "stand_on_stage": null,
+  "doubt": true,
+  "urgent": false,
+  "notes": [
+   "CPA 0.84 nm under 1.0 nm",
+   "Rule 14(c): in doubt whether head-on, so assume it is"
+  ]
+ },
+ "llm_calls": 9,
+ "tool_calls": 8,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 8,
+ "tokens": 32198,
+ "seconds": 66.6,
+ "first_output_seconds": 66.6,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 128.0 T (8 rel, starboard), 6.0 nm, aspect green 8; CPA 0.84 nm in 14.9 min\n  Situation: head_on; own ship: both_give_way; risk of collision: yes\n  Recommended: starboard by 40 deg\n  Verified by simulation: new CPA 1.25 nm, target passes on own port side, readily apparent: True\n  Why: The CPA is 0.84 nm, indicating a high risk of collision. As a head-on situation, Rule 14 requires both vessels to alter course to starboard. Rule 8(b) mandates that any maneuver must be readily apparent. Altering course 40 degrees to starboard will increase the CPA to 1.25 nm, ensuring a safe passing distance.\n  Rule 14 (Head-on Situation, p. 24): \"(a) When two power-driven vessels are meeting on reciprocal or nearly reciprocal courses so as to involve risk of collision each shall alter her course to starb...\"\n  Rule 8 (Action to Avoid Collision, p. 16): \"(a) Any action taken to avoid collision shall be taken in accordance with the Rules of this Part and shall, if the circumstances of the case admit, be positive,...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 9,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "8"
+  ],
+  "explanation": "The vessels are on a crossing course (78 degrees), which requires careful maneuvering. Since the angle is greater than 45 degrees, both vessels are crossing paths. To ensure safety, you should proactively alter course slightly to port and reduce speed to increase the separation distance and minimize the risk of collision. Maintain a proper lookout and monitor the target's movement.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "both_give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 10,
+  "new_speed_kn": 9,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "8"
+  ],
+  "explanation": "The vessels are on a crossing course (78 degrees), which requires careful maneuvering. Since the angle is greater than 45 degrees, both vessels are crossing paths. To ensure safety, you should proactively alter course slightly to port and reduce speed to increase the separation distance and minimize the risk of collision. Maintain a proper lookout and monitor the target's movement.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2523,
+ "seconds": 69.5
+}

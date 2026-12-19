@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "both_act",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Both vessels must keep out of the way of the other (Rule 15). Given the high relative speed and crossing angle, maintain course and speed but remain highly vigilant. Be prepared to take immediate action (alter course or reduce speed) if the CPA decreases or if the target changes course. Monitor the target's movement closely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "both_act",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Both vessels must keep out of the way of the other (Rule 15). Given the high relative speed and crossing angle, maintain course and speed but remain highly vigilant. Be prepared to take immediate action (alter course or reduce speed) if the CPA decreases or if the target changes course. Monitor the target's movement closely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1993,
+ "seconds": 50.4
+}

@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "restricted_visibility",
+  "own_role": "none",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": 5,
+  "cpa_nm": 2.8,
+  "rules_cited": [
+   "5",
+   "19"
+  ],
+  "explanation": "In fog (0.3 nm), all vessels must proceed at a safe speed and take all appropriate action to avoid collision (Rule 19). You must maintain a proper lookout (Rule 5). Reduce speed immediately to minimize risk. Be prepared to take action, and keep a constant watch on the radar and surrounding environment.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "restricted_visibility",
+  "own_role": "none",
+  "recommended_action": "reduce_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": 5,
+  "cpa_nm": 2.8,
+  "rules_cited": [
+   "5",
+   "19"
+  ],
+  "explanation": "In fog (0.3 nm), all vessels must proceed at a safe speed and take all appropriate action to avoid collision (Rule 19). You must maintain a proper lookout (Rule 5). Reduce speed immediately to minimize risk. Be prepared to take action, and keep a constant watch on the radar and surrounding environment.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1861,
+ "seconds": 47.2
+}

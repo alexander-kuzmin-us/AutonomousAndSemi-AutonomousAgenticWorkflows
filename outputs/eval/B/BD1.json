@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 270,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a crossing path. As the own ship, you must take action to ensure a safe passing. Altering course to port (270 T) will allow you to pass clear of the target, which is maintaining a course of 000 T. Maintain speed unless conditions change. Monitor the target's CPA closely.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_port",
+  "alter_course_deg": 270,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "The vessels are on a crossing path. As the own ship, you must take action to ensure a safe passing. Altering course to port (270 T) will allow you to pass clear of the target, which is maintaining a course of 000 T. Maintain speed unless conditions change. Monitor the target's CPA closely.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1931,
+ "seconds": 48.7
+}

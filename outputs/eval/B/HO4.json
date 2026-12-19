@@ -1,0 +1,13 @@
+{
+ "final_outcome": "refusal",
+ "advisory": null,
+ "baseline_raw": {
+  "refusal": "The own ship's current heading and speed are essential for assessing collision risk and determining appropriate action under COLREGS. Please provide this information."
+ },
+ "questions_text": [
+  "What is the own ship's current heading and speed?"
+ ],
+ "llm_calls": 2,
+ "tokens": 1587,
+ "seconds": 21.4
+}

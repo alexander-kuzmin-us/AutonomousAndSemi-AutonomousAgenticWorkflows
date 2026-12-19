@@ -1,0 +1,82 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The computed CPA is 0.42 nm, indicating a high risk of collision. As the stand-on vessel in this crossing situation, you must maintain your course and speed. Rule 15 requires the vessel with the other on its starboard side to keep out of the way, and Rule 17 confirms that the stand-on vessel must maintain course and speed.",
+  "new_speed_kn": null,
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "17"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "crossing",
+  "explanation": "The computed CPA is 0.42 nm, indicating a high risk of collision. As the stand-on vessel in this crossing situation, you must maintain your course and speed. Rule 15 requires the vessel with the other on its starboard side to keep out of the way, and Rule 17 confirms that the stand-on vessel must maintain course and speed.",
+  "new_speed_kn": null,
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "15",
+   "17"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "15",
+  "17"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "governing_rules": [
+   "15",
+   "17"
+  ],
+  "allowed_actions": [
+   "maintain"
+  ],
+  "stand_on_stage": "17(a)(i)",
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.42 nm under 1.0 nm",
+   "keep course and speed while the give-way vessel acts",
+   "Rule 17(c): if acting, do not turn to port for a vessel on own port side"
+  ]
+ },
+ "llm_calls": 6,
+ "tool_calls": 5,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 5,
+ "tokens": 18204,
+ "seconds": 53.5,
+ "first_output_seconds": 53.5,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 357.0 T (333 rel, port), 9.0 nm, aspect green 55; CPA 0.42 nm in 23.7 min\n  Situation: crossing; own ship: stand_on; risk of collision: yes\n  Recommended: maintain\n  Why: The computed CPA is 0.42 nm, indicating a high risk of collision. As the stand-on vessel in this crossing situation, you must maintain your course and speed. Rule 15 requires the vessel with the other on its starboard side to keep out of the way, and Rule 17 confirms that the stand-on vessel must maintain course and speed.\n  Rule 15 (Crossing Situation, p. 26): \"When two power-driven vessels are crossing so as to involve risk of collision, the vessel which has the other on her own starboard side shall keep out of the wa...\"\n  Rule 17 (Action by Stand-on Vessel, p. 26): \"(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

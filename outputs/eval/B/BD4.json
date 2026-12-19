@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "13",
+   "15"
+  ],
+  "explanation": "The target is on your own starboard side (014 T). Under Rule 13 (Crossing), the vessel that has the other on its own starboard side is the stand-on vessel. You should maintain your course and speed, and the target must take action to keep clear. Keep a proper lookout and monitor the target's actions.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "13",
+   "15"
+  ],
+  "explanation": "The target is on your own starboard side (014 T). Under Rule 13 (Crossing), the vessel that has the other on its own starboard side is the stand-on vessel. You should maintain your course and speed, and the target must take action to keep clear. Keep a proper lookout and monitor the target's actions.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1596,
+ "seconds": 37.4
+}

@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Since the target is currently on your port side (bearing 315 T), you are required to keep out of the way. You must alter course to starboard to pass the target on your own starboard side. Maintain a safe speed while altering course to ensure adequate separation distance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 15,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15"
+  ],
+  "explanation": "This is a crossing situation. Since the target is currently on your port side (bearing 315 T), you are required to keep out of the way. You must alter course to starboard to pass the target on your own starboard side. Maintain a safe speed while altering course to ensure adequate separation distance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2085,
+ "seconds": 50.5
+}

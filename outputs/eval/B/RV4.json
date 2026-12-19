@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "You are crossing the target's path, and the target is on your starboard beam (045 T). Under COLREGS 15, the vessel that has the other on its starboard beam is the stand-on vessel. You should maintain your course and speed. The target vessel must take action to keep clear. Due to restricted visibility, maintain a high level of vigilance and be prepared to take action if the target fails to comply.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 1.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "You are crossing the target's path, and the target is on your starboard beam (045 T). Under COLREGS 15, the vessel that has the other on its starboard beam is the stand-on vessel. You should maintain your course and speed. The target vessel must take action to keep clear. Due to restricted visibility, maintain a high level of vigilance and be prepared to take action if the target fails to comply.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1618,
+ "seconds": 39.1
+}

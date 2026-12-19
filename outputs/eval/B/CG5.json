@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 8,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the angle between your course (045\u00b0) and the target's reciprocal course (189\u00b0) is smaller than the angle between the target's course (009\u00b0) and your reciprocal course (225\u00b0), you are the give-way vessel (Rule 15). The target is faster and must be maintained on a stand-on course. You must alter course to starboard and reduce speed to safely pass the target, ensuring a large passing distance.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 8,
+  "cpa_nm": 2.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "This is a crossing situation. Since the angle between your course (045\u00b0) and the target's reciprocal course (189\u00b0) is smaller than the angle between the target's course (009\u00b0) and your reciprocal course (225\u00b0), you are the give-way vessel (Rule 15). The target is faster and must be maintained on a stand-on course. You must alter course to starboard and reduce speed to safely pass the target, ensuring a large passing distance.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 2058,
+ "seconds": 53.6
+}

@@ -1,0 +1,31 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": false,
+  "encounter_type": "no_risk",
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [],
+  "explanation": "The own ship and the target are maintaining nearly parallel courses (358 T vs 359 T). Since the target is slightly to the port side and both vessels are proceeding in similar directions, no immediate risk of collision is apparent. Maintain current course and speed to ensure continued safe separation, adhering to general seamanship principles.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": false,
+  "encounter_type": "no_risk",
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [],
+  "explanation": "The own ship and the target are maintaining nearly parallel courses (358 T vs 359 T). Since the target is slightly to the port side and both vessels are proceeding in similar directions, no immediate risk of collision is apparent. Maintain current course and speed to ensure continued safe separation, adhering to general seamanship principles.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1873,
+ "seconds": 46.4
+}

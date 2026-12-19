@@ -1,0 +1,8 @@
+=== SC2 (scope) three vessels
+OOW > Heading 000 at 12 knots. Two targets: one bearing 030 T 5 nm, course 270 at 12 knots; a second vessel bearing 330 T 4 nm, course 090 at 10 knots. Both in sight.
+  [input] validated report: {"own_heading": 0.0, "own_speed": 12.0, "target_bearing": 30.0, "bearing_reference": "true", "target_range_nm": 5.0, "target_course": 270.0, "target_speed": 12.0, "course_speed_source": "arpa", "target_type": "unknown", "visibility": "good", "in_sight": true, "observation_time_min": 0.0, "waters": "unknown"}
+  [guard] refuse: Out of scope: more than two vessels. Handle this manually and call the master.
+NO ADVICE GIVEN
+  Out of scope: more than two vessels. Handle this manually and call the master.
+  [stats] 1 LLM calls, 0 tool calls (0 rejected), 1891 tokens, 7.2 s
+

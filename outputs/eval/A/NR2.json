@@ -1,0 +1,76 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The computed encounter geometry shows a CPA of 3.7 nm, indicating a safe passing distance. The encounter is classified as no risk, and the own role is none. Maintain course and speed as per Rule 7, which requires using all available means to determine risk of collision.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "no_risk",
+  "explanation": "The computed encounter geometry shows a CPA of 3.7 nm, indicating a safe passing distance. The encounter is classified as no risk, and the own role is none. Maintain course and speed as per Rule 7, which requires using all available means to determine risk of collision.",
+  "new_speed_kn": null,
+  "own_role": "none",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": false,
+  "rules_cited": [
+   "7"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "7"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": false,
+  "encounter_type": "no_risk",
+  "own_role": "none",
+  "governing_rules": [
+   "7"
+  ],
+  "allowed_actions": [
+   "maintain"
+  ],
+  "stand_on_stage": null,
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "range opening"
+  ]
+ },
+ "llm_calls": 5,
+ "tool_calls": 4,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 4,
+ "tokens": 14052,
+ "seconds": 44.6,
+ "first_output_seconds": 44.6,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 060.0 T (330 rel, port), 4.0 nm, aspect red 165; CPA 3.70 nm in -8.6 min\n  Situation: no_risk; own ship: none; risk of collision: no\n  Recommended: maintain\n  Why: The computed encounter geometry shows a CPA of 3.7 nm, indicating a safe passing distance. The encounter is classified as no risk, and the own role is none. Maintain course and speed as per Rule 7, which requires using all available means to determine risk of collision.\n  Rule 7 (Risk of Collision, p. 14): \"(a) Every vessel shall use all available means appropriate to the prevailing circumstances and conditions to determine if risk of collision exists. If there is ...\"\n  Confidence: high\n  Proposed action, for the OOW to accept or reject."
+}

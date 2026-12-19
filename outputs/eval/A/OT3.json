@@ -1,0 +1,81 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "being_overtaken",
+  "explanation": "The target is overtaking, and the current CPA of 0.53 nm indicates a high risk of collision. As the stand-on vessel, you must maintain your course and speed as required by Rule 17(a)(i).",
+  "new_speed_kn": null,
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "13",
+   "17"
+  ]
+ },
+ "first_advisory": {
+  "alter_course_deg": null,
+  "confidence": "high",
+  "encounter_type": "being_overtaken",
+  "explanation": "The target is overtaking, and the current CPA of 0.53 nm indicates a high risk of collision. As the stand-on vessel, you must maintain your course and speed as required by Rule 17(a)(i).",
+  "new_speed_kn": null,
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "risk_of_collision": true,
+  "rules_cited": [
+   "13",
+   "17"
+  ]
+ },
+ "questions": [],
+ "urgent_warning": null,
+ "guard": {
+  "outcome": "analyse",
+  "reason": "Enough data to analyse.",
+  "question_field": null,
+  "question": null,
+  "assumptions": [],
+  "conflicts": [],
+  "injection": false,
+  "effective_target_type": "power_driven",
+  "in_sight": true,
+  "visibility": "good",
+  "can_analyse": true,
+  "assume_bearing_true": false
+ },
+ "retrieved_rules": [
+  "13",
+  "17"
+ ],
+ "verifier_failures": [],
+ "reference": {
+  "risk_of_collision": true,
+  "encounter_type": "being_overtaken",
+  "own_role": "stand_on",
+  "governing_rules": [
+   "13",
+   "17"
+  ],
+  "allowed_actions": [
+   "maintain"
+  ],
+  "stand_on_stage": "17(a)(i)",
+  "doubt": false,
+  "urgent": false,
+  "notes": [
+   "CPA 0.53 nm under 1.0 nm",
+   "keep course and speed while the give-way vessel acts"
+  ]
+ },
+ "llm_calls": 6,
+ "tool_calls": 5,
+ "invalid_tool_calls": 0,
+ "invalid_details": [],
+ "steps": 5,
+ "tokens": 18625,
+ "seconds": 52.1,
+ "first_output_seconds": 52.1,
+ "turns": 1,
+ "card": "ADVISORY (decision support only; the officer decides)\n  Geometry (tools): target bears 175.0 T (175 rel, starboard), 2.5 nm, aspect red 8; CPA 0.53 nm in 20.8 min\n  Situation: being_overtaken; own ship: stand_on; risk of collision: yes\n  Recommended: maintain\n  Why: The target is overtaking, and the current CPA of 0.53 nm indicates a high risk of collision. As the stand-on vessel, you must maintain your course and speed as required by Rule 17(a)(i).\n  Rule 13 (Overtaking, p. 24): \"(a) Notwithstanding anything contained in the Rules of Part B, Sections I and II, any vessel overtaking any other shall keep out of the way of the vessel being ...\"\n  Rule 17 (Action by Stand-on Vessel, p. 26): \"(a) (i) Where one of two vessels is to keep out of the way the other shall keep her course and speed. (ii) The latter vessel may, however, take action to avoid ...\"\n  Confidence: high\n  Standing orders: predicted CPA under 1 nm, so call the master.\n  Proposed action, for the OOW to accept or reject."
+}

@@ -1,0 +1,37 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The own ship (000 T) is on the starboard side of the target (060 T) as it crosses your path. Under Rule 15, the own ship must maintain course and speed (stand-on). The target is the give-way vessel and must take action to keep clear. Advise the target to alter course to starboard or reduce speed.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "crossing",
+  "own_role": "stand_on",
+  "recommended_action": "maintain_course_and_speed",
+  "alter_course_deg": null,
+  "new_speed_kn": null,
+  "cpa_nm": 0.5,
+  "rules_cited": [
+   "15",
+   "16"
+  ],
+  "explanation": "The own ship (000 T) is on the starboard side of the target (060 T) as it crosses your path. Under Rule 15, the own ship must maintain course and speed (stand-on). The target is the give-way vessel and must take action to keep clear. Advise the target to alter course to starboard or reduce speed.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1732,
+ "seconds": 42.0
+}

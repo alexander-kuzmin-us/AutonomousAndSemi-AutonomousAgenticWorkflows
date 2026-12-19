@@ -1,0 +1,35 @@
+{
+ "final_outcome": "advisory",
+ "advisory": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 12,
+  "cpa_nm": null,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "This is a head-on encounter. Under Rule 14, both vessels must alter course to pass port to port. You must alter course to starboard and reduce speed to safely pass the target vessel. Maintain a high level of vigilance and be prepared to take immediate action.",
+  "confidence": "high"
+ },
+ "baseline_raw": {
+  "risk_of_collision": true,
+  "encounter_type": "head_on",
+  "own_role": "give_way",
+  "recommended_action": "alter_course_starboard",
+  "alter_course_deg": 0,
+  "new_speed_kn": 12,
+  "cpa_nm": null,
+  "rules_cited": [
+   "14"
+  ],
+  "explanation": "This is a head-on encounter. Under Rule 14, both vessels must alter course to pass port to port. You must alter course to starboard and reduce speed to safely pass the target vessel. Maintain a high level of vigilance and be prepared to take immediate action.",
+  "confidence": "high"
+ },
+ "questions_text": [],
+ "llm_calls": 1,
+ "tokens": 1705,
+ "seconds": 40.7
+}
